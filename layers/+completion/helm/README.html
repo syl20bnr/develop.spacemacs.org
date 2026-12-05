@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-05 Sat 05:54 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Helm layer</title>
@@ -254,10 +254,9 @@
 <li><a href="#colorsfaces">4.7. Colors/Faces</a></li>
 <li><a href="#c-z-and-tab-switch">4.8. C-z and Tab switch</a></li>
 <li><a href="#helm-focus">4.9. Helm focus</a></li>
-<li><a href="#helm-swoop">4.10. Helm-swoop</a></li>
-<li><a href="#universal-argument">4.11. Universal argument</a></li>
-<li><a href="#replacing-text-in-several-files">4.12. Replacing text in several files</a></li>
-<li><a href="#resume-last-session">4.13. Resume last session</a></li>
+<li><a href="#universal-argument">4.10. Universal argument</a></li>
+<li><a href="#replacing-text-in-several-files">4.11. Replacing text in several files</a></li>
+<li><a href="#resume-last-session">4.12. Resume last session</a></li>
 </ul>
 </li>
 <li><a href="#external-resources">5. External resources</a></li>
@@ -265,7 +264,7 @@
 </div>
 </div>
 
-<div id="org973781e" class="figure">
+<div id="org6f754fc" class="figure">
 <p><img src="img/helm.png" alt="helm.png" />
 </p>
 </div>
@@ -293,7 +292,6 @@ Mastering your choice of completion system will make you a Spacemacs power user.
 <ul class="org-ul">
 <li>Project wide <code>grep</code> like text search via <code>helm-dir-smart-do-search</code></li>
 <li>Project wide text replacements using <code>helm-edit-mode</code></li>
-<li>Buffer wide dynamic text search via <code>helm-swoop</code></li>
 <li>Fuzzy matching for most <code>helm-sources</code></li>
 <li>Detailed configuration parameters for helms appearance</li>
 <li>Intuitive <code>transient state</code></li>
@@ -835,60 +833,8 @@ mouse-click for example), use <code>SPC w b</code> to return focus to the minibu
 </p>
 </div>
 </div>
-<div id="outline-container-helm-swoop" class="outline-3">
-<h3 id="helm-swoop"><span class="section-number-3">4.10.</span> Helm-swoop</h3>
-<div class="outline-text-3" id="text-helm-swoop">
-<p>
-<a href="https://github.com/ShingoFukuyama/helm-swoop">Helm-swoop</a> is very similar to <code>moccur</code>, it displays a <code>helm</code> buffer with all the
-occurrences of the word under point. You can then change the search query in
-real-time and navigate between them easily.
-</p>
-
-<p>
-You can even edit the occurrences directly in the <code>helm</code> buffer and apply the
-modifications to the buffer.
-</p>
-
-<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
-
-
-<colgroup>
-<col  class="org-left" />
-
-<col  class="org-left" />
-</colgroup>
-<thead>
-<tr>
-<th scope="col" class="org-left">Key binding</th>
-<th scope="col" class="org-left">Description</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td class="org-left"><code>SPC s C</code></td>
-<td class="org-left">clear <code>helm-swoop</code> own cache</td>
-</tr>
-
-<tr>
-<td class="org-left"><code>SPC s s</code></td>
-<td class="org-left">execute <code>helm-swoop</code></td>
-</tr>
-
-<tr>
-<td class="org-left"><code>SPC s S</code></td>
-<td class="org-left">execute <code>helm-multi-swoop</code></td>
-</tr>
-
-<tr>
-<td class="org-left"><code>SPC s C-s</code></td>
-<td class="org-left">execute <code>helm-multi-swoop-all</code></td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
 <div id="outline-container-universal-argument" class="outline-3">
-<h3 id="universal-argument"><span class="section-number-3">4.11.</span> Universal argument</h3>
+<h3 id="universal-argument"><span class="section-number-3">4.10.</span> Universal argument</h3>
 <div class="outline-text-3" id="text-universal-argument">
 <p>
 <code>SPC u</code> is not working before <code>helm-M-x</code> (<code>SPC SPC</code>). Instead, call <code>helm-M-x</code>
@@ -898,7 +844,7 @@ first, select the command you want to run, and press <code>C-u</code> before pre
 </div>
 </div>
 <div id="outline-container-replacing-text-in-several-files" class="outline-3">
-<h3 id="replacing-text-in-several-files"><span class="section-number-3">4.12.</span> Replacing text in several files</h3>
+<h3 id="replacing-text-in-several-files"><span class="section-number-3">4.11.</span> Replacing text in several files</h3>
 <div class="outline-text-3" id="text-replacing-text-in-several-files">
 <p>
 If you have <code>rg</code>, <code>ag</code>, or <code>ack</code> installed, replacing an occurrence of text
@@ -919,7 +865,7 @@ To replace all occurrences of <code>foo</code> with <code>bar</code> in your cur
 </div>
 </div>
 <div id="outline-container-resume-last-session" class="outline-3">
-<h3 id="resume-last-session"><span class="section-number-3">4.13.</span> Resume last session</h3>
+<h3 id="resume-last-session"><span class="section-number-3">4.12.</span> Resume last session</h3>
 <div class="outline-text-3" id="text-resume-last-session">
 <p>
 Use <code>SPC r l</code> to resume the last helm session. For instance it is handy to
@@ -940,7 +886,7 @@ quickly toggle on and off a toggle using <code>SPC h t</code>.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-05 Sat 05:54</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
