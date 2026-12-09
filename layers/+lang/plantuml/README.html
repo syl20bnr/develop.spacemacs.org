@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>plantuml layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -240,10 +239,11 @@
 </div>
 </div>
 
-<div id="org325545c" class="figure">
+<div id="org6afa567" class="figure">
 <p><img src="img/logo.png" alt="logo.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -266,7 +266,7 @@ For example, the following diagram can be defined as follows:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-plantuml"><code>@startuml
+<pre class="src src-plantuml">@startuml
 JAremko-&gt;robbyoconnor : I think the docs can benefit from some kind of illustration
 JAremko&lt;-robbyoconnor : I'm too lazy -- I have actual work to do. I link to the docs. If you can write me a diagram in plantuml, I'll gladly compile and add it.
 JAremko-&gt;robbyoconnor : *gives this diagram*
@@ -274,15 +274,16 @@ robbyoconnor&lt;-JAremko : *robbyoconnor adds it and JAremko is happy*
 ...
 robbyoconnor-&gt;theOtherPerson : And they thinks it's funny? Yup, they definitely finds it funny. Right?
 @enduml
-</code></pre>
+</pre>
 </div>
 
 
-<div id="org182b163" class="figure">
+<div id="org17e9d8e" class="figure">
 <p><img src="img/dia.png" alt="dia.png" />
 </p>
 </div>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -295,6 +296,7 @@ robbyoconnor-&gt;theOtherPerson : And they thinks it's funny? Yup, they definite
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -303,10 +305,11 @@ To use this contribution, add it to your <code>~/.spacemacs</code>
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers '(plantuml))
-</code></pre>
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers '(plantuml))
+</pre>
 </div>
 </div>
+
 <div id="outline-container-execution-modes" class="outline-3">
 <h3 id="execution-modes"><span class="section-number-3">2.1.</span> Execution modes</h3>
 <div class="outline-text-3" id="text-execution-modes">
@@ -319,10 +322,10 @@ If you want to call your local Plantuml library, set <code>plantuml-jar-path</co
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers '((plantuml :variables
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers '((plantuml :variables
     plantuml-jar-path "~/plantUml.jar"
     plantuml-default-exec-mode 'library)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -334,10 +337,10 @@ If instead you want to call your local Plantuml executable (f.e. as installed to
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers '((plantuml :variables
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers '((plantuml :variables
     plantuml-executable-path "/usr/bin/plantuml"
     plantuml-default-exec-mode 'executable)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -346,8 +349,8 @@ This will make plantuml try to use an online compile server. Be warned that this
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers '((plantuml :variables plantuml-default-exec-mode 'server)))
-</code></pre>
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers '((plantuml :variables plantuml-default-exec-mode 'server)))
+</pre>
 </div>
 
 <p>
@@ -357,6 +360,7 @@ the native package <a href="http://graphviz.org/">graphviz</a> installed on your
 </div>
 </div>
 </div>
+
 <div id="outline-container-org-babel-integration" class="outline-2">
 <h2 id="org-babel-integration"><span class="section-number-2">3.</span> Org-Babel Integration</h2>
 <div class="outline-text-2" id="text-org-babel-integration">
@@ -366,11 +370,12 @@ documents, define a value for <code>org-plantuml-jar-path</code> in your <code>~
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers '((plantuml :variables plantuml-jar-path "~/plantUml.jar" org-plantuml-jar-path "~/plantUml.jar")))
-</code></pre>
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers '((plantuml :variables plantuml-jar-path "~/plantUml.jar" org-plantuml-jar-path "~/plantUml.jar")))
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -405,7 +410,7 @@ documents, define a value for <code>org-plantuml-jar-path</code> in your <code>~
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

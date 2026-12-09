@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Mu4e layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -262,6 +261,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -269,6 +269,7 @@
 This layer adds support for the <code>Mu4e</code> email client.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -284,6 +285,7 @@ This layer adds support for the <code>Mu4e</code> email client.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -300,8 +302,8 @@ variable, as well as passing the <code>--with-emacs</code> option:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-shell"><code>brew install mu --with-emacs
-</code></pre>
+<pre class="src src-shell">brew install mu --with-emacs
+</pre>
 </div>
 
 <p>
@@ -310,10 +312,10 @@ the layer variable <code>mu4e-installation-path</code>, for example:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((mu4e :variables
                       mu4e-installation-path "/usr/share/emacs/site-lisp")))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -322,10 +324,12 @@ existing <code>dotspacemacs-configuration-layers</code> list in this file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-commands" class="outline-2">
 <h2 id="commands"><span class="section-number-2">3.</span> Commands</h2>
 <div class="outline-text-2" id="text-commands">
 </div>
+
 <div id="outline-container-global-bindings" class="outline-3">
 <h3 id="global-bindings"><span class="section-number-3">3.1.</span> Global bindings</h3>
 <div class="outline-text-3" id="text-global-bindings">
@@ -367,6 +371,7 @@ existing <code>dotspacemacs-configuration-layers</code> list in this file.
 </table>
 </div>
 </div>
+
 <div id="outline-container-headers-mode" class="outline-3">
 <h3 id="headers-mode"><span class="section-number-3">3.2.</span> Headers mode</h3>
 <div class="outline-text-3" id="text-headers-mode">
@@ -403,6 +408,7 @@ existing <code>dotspacemacs-configuration-layers</code> list in this file.
 </table>
 </div>
 </div>
+
 <div id="outline-container-view-mode" class="outline-3">
 <h3 id="view-mode"><span class="section-number-3">3.3.</span> View mode</h3>
 <div class="outline-text-3" id="text-view-mode">
@@ -439,6 +445,7 @@ existing <code>dotspacemacs-configuration-layers</code> list in this file.
 </table>
 </div>
 </div>
+
 <div id="outline-container-compose-mode" class="outline-3">
 <h3 id="compose-mode"><span class="section-number-3">3.4.</span> Compose mode</h3>
 <div class="outline-text-3" id="text-compose-mode">
@@ -486,6 +493,7 @@ existing <code>dotspacemacs-configuration-layers</code> list in this file.
 </div>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">4.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
@@ -495,6 +503,7 @@ example configuration. Refer to <code>mu4e</code>'s manual for more detailed con
 instructions.
 </p>
 </div>
+
 <div id="outline-container-multiple-accounts" class="outline-3">
 <h3 id="multiple-accounts"><span class="section-number-3">4.1.</span> Multiple Accounts</h3>
 <div class="outline-text-3" id="text-multiple-accounts">
@@ -508,7 +517,7 @@ The following example is taken from the manual:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq mu4e-contexts
+<pre class="src src-emacs-lisp">(setq mu4e-contexts
   `( ,(make-mu4e-context
   :name "Private"
   :enter-func (lambda () (mu4e-message "Switch to the Private context"))
@@ -548,7 +557,7 @@ The following example is taken from the manual:
 ;; compose with the current context is no context matches;
 ;; default is to ask
 ;; (setq mu4e-compose-context-policy nil)
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -558,6 +567,7 @@ new contexts feature.
 </p>
 </div>
 </div>
+
 <div id="outline-container-attachment-directory" class="outline-3">
 <h3 id="attachment-directory"><span class="section-number-3">4.2.</span> Attachment directory</h3>
 <div class="outline-text-3" id="text-attachment-directory">
@@ -568,16 +578,17 @@ that to <code>$HOME/Downloads</code> if it exists. You can override this in your
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq mu4e-attachment-dir "~/files")
-</code></pre>
+<pre class="src src-emacs-lisp">(setq mu4e-attachment-dir "~/files")
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-example-configuration" class="outline-3">
 <h3 id="example-configuration"><span class="section-number-3">4.3.</span> Example configuration</h3>
 <div class="outline-text-3" id="text-example-configuration">
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;;; Set up some common mu4e variables
+<pre class="src src-emacs-lisp">;;; Set up some common mu4e variables
 (setq mu4e-maildir "~/.mail"
       mu4e-trash-folder "/Trash"
       mu4e-refile-folder "/Archive"
@@ -604,10 +615,11 @@ that to <code>$HOME/Downloads</code> if it exists. You can override this in your
                         (concat "maildir:" (car maildir)))
                       mu4e-maildir-shortcuts) " OR ")
          "All inboxes" ?i)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-notifications" class="outline-3">
 <h3 id="notifications"><span class="section-number-3">4.4.</span> Notifications</h3>
 <div class="outline-text-3" id="text-notifications">
@@ -617,7 +629,7 @@ count of unread messages to the modeline.
 </p>
 
 
-<div id="org9a1bb56" class="figure">
+<div id="org2c5b950" class="figure">
 <p><img src="https://raw.githubusercontent.com/iqbalansari/mu4e-alert/master/screenshots/mu4e-alert-in-action.png" alt="mu4e-alert-in-action.png" />
 </p>
 </div>
@@ -627,6 +639,7 @@ For an extended documentation of the available customizations please refer to
 <a href="https://github.com/iqbalansari/mu4e-alert#user-content-customizations">mu4e-alert's documentation</a>
 </p>
 </div>
+
 <div id="outline-container-os-notifications" class="outline-4">
 <h4 id="os-notifications"><span class="section-number-4">4.4.1.</span> OS notifications</h4>
 <div class="outline-text-4" id="text-os-notifications">
@@ -636,8 +649,8 @@ To enable notifications about new messages, add the following line to your
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq mu4e-enable-notifications t)
-</code></pre>
+<pre class="src src-emacs-lisp">(setq mu4e-enable-notifications t)
+</pre>
 </div>
 
 <p>
@@ -646,8 +659,8 @@ or use layer variables when you add the layer to
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(mu4e :variables mu4e-enable-notifications t)
-</code></pre>
+<pre class="src src-emacs-lisp">(mu4e :variables mu4e-enable-notifications t)
+</pre>
 </div>
 
 <p>
@@ -658,17 +671,18 @@ installed libraries:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(with-eval-after-load 'mu4e-alert
+<pre class="src src-emacs-lisp">(with-eval-after-load 'mu4e-alert
   ;; Enable Desktop notifications
   (mu4e-alert-set-default-style 'notifications)) ; For Linux.
   ;; (mu4e-alert-set-default-style 'libnotify))  ; Alternative for Linux
   ;; (mu4e-alert-set-default-style 'notifier))   ; For macOS (through the
                                                  ; terminal notifier app).
   ;; (mu4e-alert-set-default-style 'growl))      ; Alternative for macOS.
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-mode-line-notifications" class="outline-4">
 <h4 id="mode-line-notifications"><span class="section-number-4">4.4.2.</span> Mode-line notifications</h4>
 <div class="outline-text-4" id="text-mode-line-notifications">
@@ -678,8 +692,8 @@ your <code>dotspacemacs/user-config</code>:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq mu4e-enable-mode-line t)
-</code></pre>
+<pre class="src src-emacs-lisp">(setq mu4e-enable-mode-line t)
+</pre>
 </div>
 
 <p>
@@ -688,12 +702,13 @@ or use layer variables when you add the layer to
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(mu4e :variables mu4e-enable-mode-line t)
-</code></pre>
+<pre class="src src-emacs-lisp">(mu4e :variables mu4e-enable-mode-line t)
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-spacemacs-layout-integration" class="outline-3">
 <h3 id="spacemacs-layout-integration"><span class="section-number-3">4.5.</span> Spacemacs layout integration</h3>
 <div class="outline-text-3" id="text-spacemacs-layout-integration">
@@ -713,18 +728,20 @@ By default the values are:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((mu4e :variables mu4e-spacemacs-layout-name "@Mu4e"
                       mu4e-spacemacs-layout-binding "m"
                       mu4e-spacemacs-kill-layout-on-exit t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-org-mu4e-integration" class="outline-3">
 <h3 id="org-mu4e-integration"><span class="section-number-3">4.6.</span> Org-mu4e integration</h3>
 <div class="outline-text-3" id="text-org-mu4e-integration">
 </div>
+
 <div id="outline-container-mu4e-link-support-in-org-mode" class="outline-4">
 <h4 id="mu4e-link-support-in-org-mode"><span class="section-number-4">4.6.1.</span> Mu4e link support in Org mode</h4>
 <div class="outline-text-4" id="text-mu4e-link-support-in-org-mode">
@@ -735,13 +752,14 @@ setting the <code>mu4e-org-link-support</code> variable when including the layer
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((mu4e :variables
                       mu4e-org-link-support nil)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-composing-org-mode-messages-in-mu4e" class="outline-4">
 <h4 id="composing-org-mode-messages-in-mu4e"><span class="section-number-4">4.6.2.</span> Composing Org mode messages in mu4e</h4>
 <div class="outline-text-4" id="text-composing-org-mode-messages-in-mu4e">
@@ -752,10 +770,10 @@ when including the layer.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((mu4e :variables
                       mu4e-org-compose-support t)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -768,6 +786,7 @@ sending.
 </div>
 </div>
 </div>
+
 <div id="outline-container-see-also" class="outline-2">
 <h2 id="see-also"><span class="section-number-2">5.</span> See also</h2>
 <div class="outline-text-2" id="text-see-also">
@@ -782,7 +801,7 @@ Refer to the official <code>mu</code> and <code>mu4e</code> documentation for ad
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

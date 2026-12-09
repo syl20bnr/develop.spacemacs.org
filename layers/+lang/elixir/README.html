@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Elixir layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -282,10 +281,11 @@
 </div>
 </div>
 
-<div id="org68eb7dc" class="figure">
+<div id="org35f6179" class="figure">
 <p><img src="img/elixir.png" alt="elixir.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -302,6 +302,7 @@ This layer adds support for <a href="http://elixir-lang.org/">Elixir</a>.
 As Alchemist is no longer maintained, elixir-ls is a preferred solution, even though it has less features at the moment.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -322,10 +323,12 @@ As Alchemist is no longer maintained, elixir-ls is a preferred solution, even th
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
 </div>
+
 <div id="outline-container-layer" class="outline-3">
 <h3 id="layer"><span class="section-number-3">2.1.</span> Layer</h3>
 <div class="outline-text-3" id="text-layer">
@@ -336,6 +339,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-choosing-a-backend" class="outline-3">
 <h3 id="choosing-a-backend"><span class="section-number-3">2.2.</span> Choosing a backend</h3>
 <div class="outline-text-3" id="text-choosing-a-backend">
@@ -344,8 +348,8 @@ To choose a default backend set the layer variable <code>elixir-backend</code>:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(elixir :variables elixir-backend 'alchemist)
-</code></pre>
+<pre class="src src-elisp">(elixir :variables elixir-backend 'alchemist)
+</pre>
 </div>
 
 <p>
@@ -360,11 +364,11 @@ Backend can be chosen on a per project basis using directory local variables
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>;;; Directory Local Variables
+<pre class="src src-elisp">;;; Directory Local Variables
 ;;; For more information see (info "(emacs) Directory Variables")
 
 ((elixir-mode (elixir-backend . lsp)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -402,6 +406,7 @@ The available options are:
 </tbody>
 </table>
 </div>
+
 <div id="outline-container-feature-comparison-in-backends" class="outline-4">
 <h4 id="feature-comparison-in-backends"><span class="section-number-4">2.2.1.</span> Feature comparison in backends</h4>
 <div class="outline-text-4" id="text-feature-comparison-in-backends">
@@ -488,10 +493,12 @@ The available options are:
 </div>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">3.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
 </div>
+
 <div id="outline-container-flycheck" class="outline-3">
 <h3 id="flycheck"><span class="section-number-3">3.1.</span> Flycheck</h3>
 <div class="outline-text-3" id="text-flycheck">
@@ -500,6 +507,7 @@ The available options are:
 time.
 </p>
 </div>
+
 <div id="outline-container-credo" class="outline-4">
 <h4 id="credo"><span class="section-number-4">3.1.1.</span> Credo</h4>
 <div class="outline-text-4" id="text-credo">
@@ -509,8 +517,8 @@ to dependencies of your project (in file <code>mix.exs</code>):
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elixir"><code>{:credo, "~&gt; 0.5", only: [:dev, :test]}
-</code></pre>
+<pre class="src src-elixir">{:credo, "~&gt; 0.5", only: [:dev, :test]}
+</pre>
 </div>
 
 <p>
@@ -518,8 +526,8 @@ Then run in your shell:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-shell"><code>$ mix deps.get
-</code></pre>
+<pre class="src src-shell">$ mix deps.get
+</pre>
 </div>
 
 <p>
@@ -527,15 +535,16 @@ For more info about mix <a href="http://elixir-lang.org/getting-started/mix-otp/
 </p>
 
 <p>
-You can tell flycheck-credo to call credo with the '&ndash;strict' argument.
+You can tell flycheck-credo to call credo with the '&#x2013;strict' argument.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq flycheck-elixir-credo-strict t)
-</code></pre>
+<pre class="src src-elisp">(setq flycheck-elixir-credo-strict t)
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-dogma" class="outline-4">
 <h4 id="dogma"><span class="section-number-4">3.1.2.</span> Dogma</h4>
 <div class="outline-text-4" id="text-dogma">
@@ -545,8 +554,8 @@ For this, add the following snippet to the dependencies in your <code>mix.exs</c
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elixir"><code>{:dogma, "~&gt; 0.1", only: [:dev]}
-</code></pre>
+<pre class="src src-elixir">{:dogma, "~&gt; 0.1", only: [:dev]}
+</pre>
 </div>
 
 <p>
@@ -554,12 +563,13 @@ Then run in your shell:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-shell"><code>$ mix deps.get
-</code></pre>
+<pre class="src src-shell">$ mix deps.get
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-language-server-protocol" class="outline-3">
 <h3 id="language-server-protocol"><span class="section-number-3">3.2.</span> Language server protocol</h3>
 <div class="outline-text-3" id="text-language-server-protocol">
@@ -576,9 +586,9 @@ For <code>elixir-ls</code> this would be:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(elixir :variables elixir-backend 'lsp
+<pre class="src src-elisp">(elixir :variables elixir-backend 'lsp
                    elixir-ls-path "*path to folder*/elixir-ls/release")
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -586,12 +596,13 @@ For <code>lexical</code> this would be:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(elixir :variables elixir-backend 'lsp
+<pre class="src src-elisp">(elixir :variables elixir-backend 'lsp
                    lsp-elixir-server-command '("*path to folder*/lexical/bin/start_lexical.sh"))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-debugger" class="outline-3">
 <h3 id="debugger"><span class="section-number-3">3.3.</span> Debugger</h3>
 <div class="outline-text-3" id="text-debugger">
@@ -607,14 +618,17 @@ as well as make sure to read this elixir-ls <a href="https://github.com/elixir-l
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
 </div>
+
 <div id="outline-container-alchemist" class="outline-3">
 <h3 id="alchemist"><span class="section-number-3">4.1.</span> Alchemist</h3>
 <div class="outline-text-3" id="text-alchemist">
 </div>
+
 <div id="outline-container-refcard" class="outline-4">
 <h4 id="refcard"><span class="section-number-4">4.1.1.</span> Refcard</h4>
 <div class="outline-text-4" id="text-refcard">
@@ -623,6 +637,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </p>
 </div>
 </div>
+
 <div id="outline-container-help" class="outline-4">
 <h4 id="help"><span class="section-number-4">4.1.2.</span> Help</h4>
 <div class="outline-text-4" id="text-help">
@@ -664,6 +679,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-mix" class="outline-4">
 <h4 id="mix"><span class="section-number-4">4.1.3.</span> Mix</h4>
 <div class="outline-text-4" id="text-mix">
@@ -705,6 +721,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-project" class="outline-4">
 <h4 id="project"><span class="section-number-4">4.1.4.</span> Project</h4>
 <div class="outline-text-4" id="text-project">
@@ -736,6 +753,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-evaluation-in-place" class="outline-4">
 <h4 id="evaluation-in-place"><span class="section-number-4">4.1.5.</span> Evaluation in place</h4>
 <div class="outline-text-4" id="text-evaluation-in-place">
@@ -787,6 +805,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-repl-interactions" class="outline-4">
 <h4 id="repl-interactions"><span class="section-number-4">4.1.6.</span> REPL interactions</h4>
 <div class="outline-text-4" id="text-repl-interactions">
@@ -848,6 +867,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-tests" class="outline-4">
 <h4 id="tests"><span class="section-number-4">4.1.7.</span> Tests</h4>
 <div class="outline-text-4" id="text-tests">
@@ -929,6 +949,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-compile" class="outline-4">
 <h4 id="compile"><span class="section-number-4">4.1.8.</span> Compile</h4>
 <div class="outline-text-4" id="text-compile">
@@ -965,6 +986,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-execute" class="outline-4">
 <h4 id="execute"><span class="section-number-4">4.1.9.</span> Execute</h4>
 <div class="outline-text-4" id="text-execute">
@@ -1001,6 +1023,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-code-definition-jump" class="outline-4">
 <h4 id="code-definition-jump"><span class="section-number-4">4.1.10.</span> Code Definition Jump</h4>
 <div class="outline-text-4" id="text-code-definition-jump">
@@ -1057,6 +1080,7 @@ You find and overview of all the key bindings on the <a href="https://github.com
 </table>
 </div>
 </div>
+
 <div id="outline-container-hex-packages" class="outline-4">
 <h4 id="hex-packages"><span class="section-number-4">4.1.11.</span> Hex (packages)</h4>
 <div class="outline-text-4" id="text-hex-packages">
@@ -1107,6 +1131,7 @@ Hex is the package manager for Elixir &amp; Erlang ecosystem. See <a href="https
 </table>
 </div>
 </div>
+
 <div id="outline-container-macro-expand" class="outline-4">
 <h4 id="macro-expand"><span class="section-number-4">4.1.12.</span> Macro expand</h4>
 <div class="outline-text-4" id="text-macro-expand">
@@ -1168,6 +1193,7 @@ Hex is the package manager for Elixir &amp; Erlang ecosystem. See <a href="https
 </table>
 </div>
 </div>
+
 <div id="outline-container-formatting" class="outline-4">
 <h4 id="formatting"><span class="section-number-4">4.1.13.</span> Formatting</h4>
 <div class="outline-text-4" id="text-formatting">
@@ -1194,6 +1220,7 @@ Hex is the package manager for Elixir &amp; Erlang ecosystem. See <a href="https
 </table>
 </div>
 </div>
+
 <div id="outline-container-debugging" class="outline-4">
 <h4 id="debugging"><span class="section-number-4">4.1.14.</span> Debugging</h4>
 <div class="outline-text-4" id="text-debugging">
@@ -1221,6 +1248,7 @@ Hex is the package manager for Elixir &amp; Erlang ecosystem. See <a href="https
 </div>
 </div>
 </div>
+
 <div id="outline-container-lsp" class="outline-3">
 <h3 id="lsp"><span class="section-number-3">4.2.</span> LSP</h3>
 <div class="outline-text-3" id="text-lsp">
@@ -1228,6 +1256,7 @@ Hex is the package manager for Elixir &amp; Erlang ecosystem. See <a href="https
 You find and overview of all the key bindings on the <a href="https://github.com/syl20bnr/spacemacs/tree/develop/layers/%2Btools/lsp#key-bindings">lsp layer description</a>.
 </p>
 </div>
+
 <div id="outline-container-debugging-1" class="outline-4">
 <h4 id="debugging-1"><span class="section-number-4">4.2.1.</span> Debugging</h4>
 <div class="outline-text-4" id="text-debugging-1">
@@ -1242,7 +1271,7 @@ complete list of key bindings on the <a href="https://github.com/syl20bnr/spacem
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

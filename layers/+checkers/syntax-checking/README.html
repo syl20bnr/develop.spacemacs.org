@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Syntax Checking layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -248,10 +247,11 @@
 </div>
 </div>
 
-<div id="orgd4a4758" class="figure">
+<div id="org4aa5634" class="figure">
 <p><img src="img/flycheck.png" alt="flycheck.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -259,6 +259,7 @@
 This layer adds on-the-fly syntax checking to all supported language layers.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -269,6 +270,7 @@ This layer adds on-the-fly syntax checking to all supported language layers.
 </div>
 </div>
 </div>
+
 <div id="outline-container-installation" class="outline-2">
 <h2 id="installation"><span class="section-number-2">2.</span> Installation</h2>
 <div class="outline-text-2" id="text-installation">
@@ -278,9 +280,9 @@ To use this configuration layer, add <code>syntax-checking</code> to
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '(syntax-checking))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -305,10 +307,12 @@ of the layer system.
 </p>
 </div>
 </div>
+
 <div id="outline-container-customization" class="outline-2">
 <h2 id="customization"><span class="section-number-2">3.</span> Customization</h2>
 <div class="outline-text-2" id="text-customization">
 </div>
+
 <div id="outline-container-enable-flycheck-manually" class="outline-3">
 <h3 id="enable-flycheck-manually"><span class="section-number-3">3.1.</span> Enable Flycheck Manually</h3>
 <div class="outline-text-3" id="text-enable-flycheck-manually">
@@ -320,10 +324,10 @@ feature and make flycheck manually available by setting the variable
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((syntax-checking :variables
                                  syntax-checking-enable-by-default nil)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -334,6 +338,7 @@ after layers so your settings won't be overridden.)
 </p>
 </div>
 </div>
+
 <div id="outline-container-tooltip-pop-up" class="outline-3">
 <h3 id="tooltip-pop-up"><span class="section-number-3">3.2.</span> Tooltip Pop-up</h3>
 <div class="outline-text-3" id="text-tooltip-pop-up">
@@ -344,13 +349,14 @@ to <code>nil</code>.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((syntax-checking :variables
                                  syntax-checking-enable-tooltips nil)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-error-list-pop-up" class="outline-3">
 <h3 id="error-list-pop-up"><span class="section-number-3">3.3.</span> Error List Pop-up</h3>
 <div class="outline-text-3" id="text-error-list-pop-up">
@@ -378,14 +384,15 @@ For example, to have the pop window appear on the right side of the frame with
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((syntax-checking :variables
                      syntax-checking-window-position 'right
                      syntax-checking-window-width 60
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-error-indicator-on-fringemargin" class="outline-3">
 <h3 id="error-indicator-on-fringemargin"><span class="section-number-3">3.4.</span> Error Indicator on Fringe/Margin</h3>
 <div class="outline-text-3" id="text-error-indicator-on-fringemargin">
@@ -427,11 +434,11 @@ For example, if you prefer the original fringe bitmap to Spacemacs's default:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((syntax-checking :variables
                      ;; unset the first value to use flycheck's default fringe
                      syntax-checking-indication-symbol '(nil . nil)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -439,15 +446,16 @@ Or say if you want to display the indicator on the <code>left-margin</code> as a
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((syntax-checking :variables
                      flycheck-indication-mode 'left-margin
                      ;; set the second value for custom margin string
                      syntax-checking-indication-symbol '(nil . "*"))))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enable-traditional-error-navigation" class="outline-3">
 <h3 id="enable-traditional-error-navigation"><span class="section-number-3">3.5.</span> Enable Traditional Error Navigation</h3>
 <div class="outline-text-3" id="text-enable-traditional-error-navigation">
@@ -463,14 +471,15 @@ To do so, set <code>syntax-checking-use-standard-error-navigation</code> to non-
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((syntax-checking :variables
                                  syntax-checking-use-standard-error-navigation t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -546,6 +555,7 @@ To do so, set <code>syntax-checking-use-standard-error-navigation</code> to non-
 </tbody>
 </table>
 </div>
+
 <div id="outline-container-error-list-interaction" class="outline-3">
 <h3 id="error-list-interaction"><span class="section-number-3">4.1.</span> Error list interaction</h3>
 <div class="outline-text-3" id="text-error-list-interaction">
@@ -611,7 +621,7 @@ available:
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

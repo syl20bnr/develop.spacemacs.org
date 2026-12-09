@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ocaml layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -248,10 +247,11 @@
 </div>
 </div>
 
-<div id="org3b4e00a" class="figure">
+<div id="org09cec25" class="figure">
 <p><img src="img/ocaml.png" alt="ocaml.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -259,6 +259,7 @@
 This is a very basic layer for editing ocaml files.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -273,10 +274,12 @@ This is a very basic layer for editing ocaml files.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
 </div>
+
 <div id="outline-container-layer" class="outline-3">
 <h3 id="layer"><span class="section-number-3">2.1.</span> Layer</h3>
 <div class="outline-text-3" id="text-layer">
@@ -287,6 +290,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-using-merlin-for-error-reporting" class="outline-3">
 <h3 id="using-merlin-for-error-reporting"><span class="section-number-3">2.2.</span> Using merlin for error reporting</h3>
 <div class="outline-text-3" id="text-using-merlin-for-error-reporting">
@@ -298,11 +302,12 @@ by adding <a href="https://github.com/flycheck/flycheck-ocaml">flycheck-ocaml</a
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>dotspacemacs-excluded-packages '(... flycheck-ocaml ... )
-</code></pre>
+<pre class="src src-emacs-lisp">dotspacemacs-excluded-packages '(... flycheck-ocaml ... )
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-opam-packages" class="outline-3">
 <h3 id="opam-packages"><span class="section-number-3">2.3.</span> OPAM packages</h3>
 <div class="outline-text-3" id="text-opam-packages">
@@ -321,8 +326,8 @@ To install them, use the following command:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>opam install merlin utop ocp-indent ocamlformat
-</code></pre>
+<pre class="src src-sh">opam install merlin utop ocp-indent ocamlformat
+</pre>
 </div>
 
 <p>
@@ -330,12 +335,13 @@ Make sure opam is initialized and configured.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>opam init
+<pre class="src src-sh">opam init
 opam config setup -a
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enabling-formatting-on-save" class="outline-3">
 <h3 id="enabling-formatting-on-save"><span class="section-number-3">2.4.</span> Enabling formatting on save</h3>
 <div class="outline-text-3" id="text-enabling-formatting-on-save">
@@ -345,12 +351,13 @@ variable <code>ocaml-format-on-save</code>, e.g.,
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(ocaml :variables ocaml-format-on-save t)
-</code></pre>
+<pre class="src src-emacs-lisp">(ocaml :variables ocaml-format-on-save t)
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">3.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -481,6 +488,7 @@ variable <code>ocaml-format-on-save</code>, e.g.,
 </tbody>
 </table>
 </div>
+
 <div id="outline-container-repl-utop" class="outline-3">
 <h3 id="repl-utop"><span class="section-number-3">3.1.</span> REPL (utop)</h3>
 <div class="outline-text-3" id="text-repl-utop">
@@ -547,6 +555,7 @@ variable <code>ocaml-format-on-save</code>, e.g.,
 </table>
 </div>
 </div>
+
 <div id="outline-container-dune" class="outline-3">
 <h3 id="dune"><span class="section-number-3">3.2.</span> Dune</h3>
 <div class="outline-text-3" id="text-dune">
@@ -649,6 +658,7 @@ variable <code>ocaml-format-on-save</code>, e.g.,
 </div>
 </div>
 </div>
+
 <div id="outline-container-todo-layer-improvements-list" class="outline-2">
 <h2 id="todo-layer-improvements-list"><span class="section-number-2">4.</span> <span class="todo TODO">TODO</span> layer improvements list</h2>
 <div class="outline-text-2" id="text-todo-layer-improvements-list">
@@ -662,7 +672,7 @@ variable <code>ocaml-format-on-save</code>, e.g.,
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

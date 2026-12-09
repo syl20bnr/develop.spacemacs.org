@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:36 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Translate Layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -245,10 +244,11 @@
 </div>
 </div>
 
-<div id="org4a07efc" class="figure">
+<div id="orgf76f1f7" class="figure">
 <p><img src="img/screen-record.gif" alt="screen-record.gif" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -257,6 +257,7 @@ This layer is designed for Paragraph-oriented minor mode for
 side-by-side document translation workflow.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -267,6 +268,7 @@ side-by-side document translation workflow.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -276,6 +278,7 @@ add <code>translate</code> to the existing <code>dotspacemacs-configuration-laye
 </p>
 </div>
 </div>
+
 <div id="outline-container-usage" class="outline-2">
 <h2 id="usage"><span class="section-number-2">3.</span> Usage</h2>
 <div class="outline-text-2" id="text-usage">
@@ -288,6 +291,7 @@ sync with the cursor in the translation buffer.
 </p>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">4.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
@@ -297,6 +301,7 @@ No custom user config lines are necessary. For more details please see the homep
 of package <a href="https://github.com/rayw000/translate-mode">translate-mode</a> and <a href="https://github.com/lorniu/gt.el/">gt</a>.
 </p>
 </div>
+
 <div id="outline-container-languages" class="outline-3">
 <h3 id="languages"><span class="section-number-3">4.1.</span> Languages</h3>
 <div class="outline-text-3" id="text-languages">
@@ -305,11 +310,12 @@ You need to set languages to make online translation work.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(translate :variables gt-langs '(en zh fr))
-</code></pre>
+<pre class="src src-emacs-lisp">(translate :variables gt-langs '(en zh fr))
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-highlighting" class="outline-3">
 <h3 id="highlighting"><span class="section-number-3">4.2.</span> Highlighting</h3>
 <div class="outline-text-3" id="text-highlighting">
@@ -318,11 +324,12 @@ Set <code>translate-enable-highlight</code> to <code>nil</code> to disable highl
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(translate :variables translate-enable-highlight nil)
-</code></pre>
+<pre class="src src-emacs-lisp">(translate :variables translate-enable-highlight nil)
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-read-only" class="outline-3">
 <h3 id="read-only"><span class="section-number-3">4.3.</span> Read-only</h3>
 <div class="outline-text-3" id="text-read-only">
@@ -331,11 +338,12 @@ You can set <code>translate-reference-buffer-read-only</code> to <code>t</code> 
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(translate :variables translate-reference-buffer-read-only t)
-</code></pre>
+<pre class="src src-emacs-lisp">(translate :variables translate-reference-buffer-read-only t)
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-face" class="outline-3">
 <h3 id="face"><span class="section-number-3">4.4.</span> Face</h3>
 <div class="outline-text-3" id="text-face">
@@ -346,12 +354,13 @@ color to red, for example.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>'(translate-paragraph-highlight ((t (:extend t :background "red"))))
-</code></pre>
+<pre class="src src-emacs-lisp">'(translate-paragraph-highlight ((t (:extend t :background "red"))))
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">5.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -403,6 +412,7 @@ color to red, for example.
 </table>
 </div>
 </div>
+
 <div id="outline-container-variables" class="outline-2">
 <h2 id="variables"><span class="section-number-2">6.</span> Variables</h2>
 <div class="outline-text-2" id="text-variables">
@@ -446,7 +456,7 @@ These variables can be used to customize <code>translate</code> layer.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:36</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

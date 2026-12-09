@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Rust layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -259,10 +258,11 @@
 </div>
 </div>
 
-<div id="orgb612430" class="figure">
+<div id="orgb922e1b" class="figure">
 <p><img src="img/rust.png" alt="rust.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -270,6 +270,7 @@
 This layer supports <a href="https://www.rust-lang.org">Rust</a> development in Spacemacs.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -282,10 +283,12 @@ This layer supports <a href="https://www.rust-lang.org">Rust</a> development in 
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
 </div>
+
 <div id="outline-container-layer" class="outline-3">
 <h3 id="layer"><span class="section-number-3">2.1.</span> Layer</h3>
 <div class="outline-text-3" id="text-layer">
@@ -300,6 +303,7 @@ The <code>toml</code> layer is automatically loaded when using this layer.
 </p>
 </div>
 </div>
+
 <div id="outline-container-lsp" class="outline-3">
 <h3 id="lsp"><span class="section-number-3">2.2.</span> LSP</h3>
 <div class="outline-text-3" id="text-lsp">
@@ -307,6 +311,7 @@ The <code>toml</code> layer is automatically loaded when using this layer.
 The <code>lsp</code> backend will be automatically enabled if the layer <code>lsp</code> is used.
 </p>
 </div>
+
 <div id="outline-container-autocompletion" class="outline-4">
 <h4 id="autocompletion"><span class="section-number-4">2.2.1.</span> Autocompletion</h4>
 <div class="outline-text-4" id="text-autocompletion">
@@ -315,6 +320,7 @@ To enable auto-completion, ensure that the <code>auto-completion</code> layer is
 </p>
 </div>
 </div>
+
 <div id="outline-container-debugger-dap-integration" class="outline-4">
 <h4 id="debugger-dap-integration"><span class="section-number-4">2.2.2.</span> Debugger (dap integration)</h4>
 <div class="outline-text-4" id="text-debugger-dap-integration">
@@ -323,6 +329,7 @@ To install the debug adapter you may run <code>M-x dap-gdb-lldb-setup</code> whe
 </p>
 </div>
 </div>
+
 <div id="outline-container-reloading-workspace" class="outline-4">
 <h4 id="reloading-workspace"><span class="section-number-4">2.2.3.</span> Reloading Workspace</h4>
 <div class="outline-text-4" id="text-reloading-workspace">
@@ -343,14 +350,15 @@ You can configure it in your <code>~/.spacemacs</code>.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-#+begin_src"><code>(rust :variables
+<pre class="src src-#+begin_src">(rust :variables
        lsp-rust-analyzer-cargo-auto-reload t
        rustic-format-on-save t)
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-cargo" class="outline-3">
 <h3 id="cargo"><span class="section-number-3">2.3.</span> Cargo</h3>
 <div class="outline-text-3" id="text-cargo">
@@ -359,6 +367,7 @@ You can configure it in your <code>~/.spacemacs</code>.
 instructions can be found on the main page of <a href="http://doc.crates.io/index.html">Cargo</a>.
 </p>
 </div>
+
 <div id="outline-container-cargo-edit" class="outline-4">
 <h4 id="cargo-edit"><span class="section-number-4">2.3.1.</span> cargo-edit</h4>
 <div class="outline-text-4" id="text-cargo-edit">
@@ -367,11 +376,12 @@ instructions can be found on the main page of <a href="http://doc.crates.io/inde
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>cargo install cargo-edit
-</code></pre>
+<pre class="src src-sh">cargo install cargo-edit
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-cargo-outdated" class="outline-4">
 <h4 id="cargo-outdated"><span class="section-number-4">2.3.2.</span> cargo-outdated</h4>
 <div class="outline-text-4" id="text-cargo-outdated">
@@ -380,12 +390,13 @@ instructions can be found on the main page of <a href="http://doc.crates.io/inde
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>cargo install cargo-outdated
-</code></pre>
+<pre class="src src-sh">cargo install cargo-outdated
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-rustfmt" class="outline-3">
 <h3 id="rustfmt"><span class="section-number-3">2.4.</span> Rustfmt</h3>
 <div class="outline-text-3" id="text-rustfmt">
@@ -394,8 +405,8 @@ Format Rust code according to style guidelines using <a href="https://github.com
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>rustup component add rustfmt
-</code></pre>
+<pre class="src src-sh">rustup component add rustfmt
+</pre>
 </div>
 
 <p>
@@ -403,6 +414,7 @@ To enable automatic buffer formatting on save, set the variable <code>rustic-for
 </p>
 </div>
 </div>
+
 <div id="outline-container-clippy" class="outline-3">
 <h3 id="clippy"><span class="section-number-3">2.5.</span> Clippy</h3>
 <div class="outline-text-3" id="text-clippy">
@@ -411,11 +423,12 @@ To enable automatic buffer formatting on save, set the variable <code>rustic-for
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>rustup component add clippy
-</code></pre>
+<pre class="src src-sh">rustup component add clippy
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-analyzer" class="outline-3">
 <h3 id="analyzer"><span class="section-number-3">2.6.</span> Analyzer</h3>
 <div class="outline-text-3" id="text-analyzer">
@@ -424,12 +437,13 @@ To enable automatic buffer formatting on save, set the variable <code>rustic-for
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>rustup component add rust-analyzer
-</code></pre>
+<pre class="src src-sh">rustup component add rust-analyzer
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">3.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -575,6 +589,7 @@ To enable automatic buffer formatting on save, set the variable <code>rustic-for
 </tbody>
 </table>
 </div>
+
 <div id="outline-container-debugger" class="outline-3">
 <h3 id="debugger"><span class="section-number-3">3.1.</span> Debugger</h3>
 <div class="outline-text-3" id="text-debugger">
@@ -588,7 +603,7 @@ complete list of key bindings on the <a href="https://github.com/syl20bnr/spacem
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

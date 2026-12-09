@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Quick start</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -242,6 +241,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-configuration-layers" class="outline-2">
 <h2 id="configuration-layers"><span class="section-number-2">1.</span> Configuration layers</h2>
 <div class="outline-text-2" id="text-configuration-layers">
@@ -292,7 +292,7 @@ own layer.
 The following command creates a layer in the <code>private</code> directory:
 </p>
 
-<pre class="example" id="orgcf8d3d6">
+<pre class="example" id="org508850b">
 SPC SPC configuration-layer/create-layer RET
 </pre>
 
@@ -307,6 +307,7 @@ the <a href="DOCUMENTATION.html">documentation</a>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-dotfile-spacemacs" class="outline-2">
 <h2 id="dotfile-spacemacs"><span class="section-number-2">2.</span> Dotfile (.spacemacs)</h2>
 <div class="outline-text-2" id="text-dotfile-spacemacs">
@@ -319,7 +320,7 @@ is also a means to customizing Spacemacs.
 The following command will create a <code>.spacemacs</code> file in your home directory:
 </p>
 
-<pre class="example" id="orgc0cde8e">
+<pre class="example" id="orgd0c9d1f">
 SPC SPC dotspacemacs/install RET
 </pre>
 
@@ -327,7 +328,7 @@ SPC SPC dotspacemacs/install RET
 To open the installed dotfile:
 </p>
 
-<pre class="example" id="orgf7accc7">
+<pre class="example" id="org6d20708">
 SPC f e d
 </pre>
 
@@ -337,9 +338,9 @@ To load some configuration layers using the variable
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>;; List of configuration layers to load.
+<pre class="src src-elisp">;; List of configuration layers to load.
 dotspacemacs-configuration-layers '(auto-completion amx)
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -349,12 +350,12 @@ Variables can be directly set within <code>dotspacemacs-configuration-layers</co
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>;; List of configuration layers to load.
+<pre class="src src-elisp">;; List of configuration layers to load.
 dotspacemacs-configuration-layers '(auto-completion
                                     (git :variables
                                          git-magit-status-fullscreen t)
                                     amx)
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -369,6 +370,7 @@ more details.
 </p>
 </div>
 </div>
+
 <div id="outline-container-dotdirectory-spacemacsd" class="outline-2">
 <h2 id="dotdirectory-spacemacsd"><span class="section-number-2">3.</span> Dotdirectory (~/.spacemacs.d)</h2>
 <div class="outline-text-2" id="text-dotdirectory-spacemacsd">
@@ -397,10 +399,12 @@ side-by-side without the need to rename and backup <code>~/.emacs.d/</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-learning-spacemacs" class="outline-2">
 <h2 id="learning-spacemacs"><span class="section-number-2">4.</span> Learning Spacemacs</h2>
 <div class="outline-text-2" id="text-learning-spacemacs">
 </div>
+
 <div id="outline-container-editing-styles" class="outline-3">
 <h3 id="editing-styles"><span class="section-number-3">4.1.</span> Editing Styles</h3>
 <div class="outline-text-3" id="text-editing-styles">
@@ -411,6 +415,7 @@ in the dotfile <code>~/.spacemacs</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-the-leader-keys" class="outline-3">
 <h3 id="the-leader-keys"><span class="section-number-3">4.2.</span> The leader keys</h3>
 <div class="outline-text-3" id="text-the-leader-keys">
@@ -438,6 +443,7 @@ where all the major-mode specific commands are bound.
 </p>
 </div>
 </div>
+
 <div id="outline-container-evil-tutor" class="outline-3">
 <h3 id="evil-tutor"><span class="section-number-3">4.3.</span> Evil-tutor</h3>
 <div class="outline-text-3" id="text-evil-tutor">
@@ -448,6 +454,7 @@ to begin an Evil-adapted Vimtutor.
 </p>
 </div>
 </div>
+
 <div id="outline-container-universal-argument" class="outline-3">
 <h3 id="universal-argument"><span class="section-number-3">4.4.</span> Universal argument</h3>
 <div class="outline-text-3" id="text-universal-argument">
@@ -457,6 +464,7 @@ instead of <code>C-u</code> because the latter is used to scroll up as in Vim.
 </p>
 </div>
 </div>
+
 <div id="outline-container-configuration-layers-and-package-discovery" class="outline-3">
 <h3 id="configuration-layers-and-package-discovery"><span class="section-number-3">4.5.</span> Configuration layers and Package discovery</h3>
 <div class="outline-text-3" id="text-configuration-layers-and-package-discovery">
@@ -471,6 +479,7 @@ function of a package.
 </p>
 </div>
 </div>
+
 <div id="outline-container-key-bindings-discovery" class="outline-3">
 <h3 id="key-bindings-discovery"><span class="section-number-3">4.6.</span> Key bindings discovery</h3>
 <div class="outline-text-3" id="text-key-bindings-discovery">
@@ -483,7 +492,7 @@ a buffer appears after one second listing the possible keys for this prefix.
 It is also possible to search for specific key bindings by pressing:
 </p>
 
-<pre class="example" id="org8b3aeba">
+<pre class="example" id="org214c550">
 SPC ?
 </pre>
 
@@ -492,7 +501,7 @@ To narrow the bindings list to those prefixed with <code>SPC</code>,
 type a pattern like this regular expression:
 </p>
 
-<pre class="example" id="orge1af57a">
+<pre class="example" id="orgd7c7cae">
 SPC\ b
 </pre>
 
@@ -503,6 +512,7 @@ backslash, an actual space and a lowercase <code>b</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-describe-functions" class="outline-3">
 <h3 id="describe-functions"><span class="section-number-3">4.7.</span> Describe functions</h3>
 <div class="outline-text-3" id="text-describe-functions">
@@ -555,6 +565,7 @@ about functions, variables, modes etc. These commands are bound thusly:
 </div>
 </div>
 </div>
+
 <div id="outline-container-how-tos" class="outline-2">
 <h2 id="how-tos"><span class="section-number-2">5.</span> How-To's</h2>
 <div class="outline-text-2" id="text-how-tos">
@@ -566,7 +577,7 @@ Some quick <code>how-to's</code> are compiled in the <a href="FAQ.html#how-do-i"
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

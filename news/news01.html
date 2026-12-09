@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Newsletter #01: About the 0.200 release</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -263,6 +262,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-introduction" class="outline-2">
 <h2 id="introduction"><span class="section-number-2">1.</span> Introduction</h2>
 <div class="outline-text-2" id="text-introduction">
@@ -289,6 +289,7 @@ Let's start with the hottest section: breaking changes!
 </p>
 </div>
 </div>
+
 <div id="outline-container-breaking-changes" class="outline-2">
 <h2 id="breaking-changes"><span class="section-number-2">2.</span> Breaking changes</h2>
 <div class="outline-text-2" id="text-breaking-changes">
@@ -304,6 +305,7 @@ made to the key bindings, some of them are deep changes and anyone using the
 develop branch had to adapt to them at some point, the result seems to worth it.
 </p>
 </div>
+
 <div id="outline-container-support-for-emacs-243-has-been-dropped" class="outline-3">
 <h3 id="support-for-emacs-243-has-been-dropped"><span class="section-number-3">2.1.</span> Support for Emacs 24.3 has been dropped</h3>
 <div class="outline-text-3" id="text-support-for-emacs-243-has-been-dropped">
@@ -318,6 +320,7 @@ process you can try the <a href="https://gitter.im/syl20bnr/spacemacs">Gitter ch
 </p>
 </div>
 </div>
+
 <div id="outline-container-some-modifications-in-the-layer-format" class="outline-3">
 <h3 id="some-modifications-in-the-layer-format"><span class="section-number-3">2.2.</span> Some modifications in the layer format</h3>
 <div class="outline-text-3" id="text-some-modifications-in-the-layer-format">
@@ -333,7 +336,7 @@ We renamed <code>extensions</code> directories in layers to <code>local</code> a
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; in extensions.el
+<pre class="src src-emacs-lisp">;; in extensions.el
 (setq python-post-extensions
   '(
     nose
@@ -341,7 +344,7 @@ We renamed <code>extensions</code> directories in layers to <code>local</code> a
     python-compile
     py-yapf
     ))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -349,7 +352,7 @@ We renamed <code>extensions</code> directories in layers to <code>local</code> a
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; in packages.el
+<pre class="src src-emacs-lisp">;; in packages.el
 (setq python-packages
   '(
     ;; skipping packages before...
@@ -357,7 +360,7 @@ We renamed <code>extensions</code> directories in layers to <code>local</code> a
     (pylookup :location local)
     ;; skipping packages after...
     ))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -370,14 +373,14 @@ replaced by the <code>:excluded</code> keyword in <code>&lt;layer&gt;-packages</
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq vim-empty-lines-packages
+<pre class="src src-emacs-lisp">(setq vim-empty-lines-packages
       '(
         (vim-empty-lines-mode :location local)
         ))
 
 (setq vim-empty-lines-excluded-packages
       '(vi-tilde-fringe))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -385,12 +388,12 @@ replaced by the <code>:excluded</code> keyword in <code>&lt;layer&gt;-packages</
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq vim-empty-lines-packages
+<pre class="src src-emacs-lisp">(setq vim-empty-lines-packages
       '(
         (vim-empty-lines-mode :location local)
         (vi-tilde-fringe :excluded t)
         ))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -403,6 +406,7 @@ a dedicated <code>layers.el</code> file. An example can be found in the
 </p>
 </div>
 </div>
+
 <div id="outline-container-controlling-downloaded-packages" class="outline-3">
 <h3 id="controlling-downloaded-packages"><span class="section-number-3">2.3.</span> Controlling downloaded packages</h3>
 <div class="outline-text-3" id="text-controlling-downloaded-packages">
@@ -426,6 +430,7 @@ them if they become unused</li>
 </ul>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-3">
 <h3 id="key-bindings"><span class="section-number-3">2.4.</span> Key bindings</h3>
 <div class="outline-text-3" id="text-key-bindings">
@@ -446,7 +451,7 @@ the central sequence to execute <span class="underline">any</span> interactive f
 Where is the <code>avy</code> command then ? We reorganised from the ground up the prefix
 <code>SPC j</code> for all jump commands. In the conventions a doubled key is often used
 for the default command under a given prefix, for instance <code>SPC b b</code> is for
-buffer selection, <code>SPC f f</code> for file selection etc&hellip; The "jump to character"
+buffer selection, <code>SPC f f</code> for file selection etc&#x2026; The "jump to character"
 command of <code>avy</code> is then under <code>SPC j j</code>. Here is a detailed list of the new
 <code>SPC j</code> prefix:
 </p>
@@ -525,7 +530,7 @@ actions bound to different keys between <code>SPC g</code> and the <code>magit</
 accessible under <code>?</code>. The new available keys allowed us to move some key
 bindings directly under <code>SPC g</code> like <code>git-link</code> which is now under <code>SPC g l</code>,
 it makes more sense to have it under <code>SPC g l</code> since it is agnostic of the
-hosting platform (i.e. it works with <code>GitHub</code>, <code>GitLab</code> etc&hellip;).
+hosting platform (i.e. it works with <code>GitHub</code>, <code>GitLab</code> etc&#x2026;).
 </p>
 
 <p>
@@ -548,10 +553,12 @@ new <code>hydra</code> powered macro <code>spacemacs|define-transient-state</cod
 </div>
 </div>
 </div>
+
 <div id="outline-container-whats-new-" class="outline-2">
 <h2 id="whats-new-"><span class="section-number-2">3.</span> What's new ?</h2>
 <div class="outline-text-2" id="text-whats-new-">
 </div>
+
 <div id="outline-container-startup-improvments" class="outline-3">
 <h3 id="startup-improvments"><span class="section-number-3">3.1.</span> Startup improvments</h3>
 <div class="outline-text-3" id="text-startup-improvments">
@@ -562,6 +569,7 @@ scale as we add new layers and packages to the distribution.
 </p>
 </div>
 </div>
+
 <div id="outline-container-improved-composability" class="outline-3">
 <h3 id="improved-composability"><span class="section-number-3">3.2.</span> Improved composability</h3>
 <div class="outline-text-3" id="text-improved-composability">
@@ -591,7 +599,7 @@ An exhaustive list of all the <code>spacemacs</code> layers:
 <p>
 For people wanting an even more bare Emacs experience try the distribution
 layer <code>spacemacs-bootstrap</code> which installs only essential packages like
-<code>use-package</code>, <code>which-key</code>, etc&hellip;
+<code>use-package</code>, <code>which-key</code>, etc&#x2026;
 </p>
 
 <p>
@@ -602,9 +610,9 @@ packages <code>display-fill-column-indicator</code> and <code>golden-ratio</code
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq dotspacemacs-configuration-layers
   (spacemacs-ui-visual :packages display-fill-column-indicator golden-ratio))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -612,12 +620,13 @@ Another example to select all the packages except <code>fancy-battery</code>:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq dotspacemacs-configuration-layers
   (spacemacs-ui-visual :packages (not fancy-battery))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-improved-stability" class="outline-3">
 <h3 id="improved-stability"><span class="section-number-3">3.3.</span> Improved stability</h3>
 <div class="outline-text-3" id="text-improved-stability">
@@ -650,6 +659,7 @@ all packages are installed in the same <code>elpa</code> directory.
 </p>
 </div>
 </div>
+
 <div id="outline-container-lazy-installation-of-layers" class="outline-3">
 <h3 id="lazy-installation-of-layers"><span class="section-number-3">3.4.</span> Lazy installation of layers</h3>
 <div class="outline-text-3" id="text-lazy-installation-of-layers">
@@ -680,6 +690,7 @@ supported extension).</li>
 </ul>
 </div>
 </div>
+
 <div id="outline-container-a-better-hybrid-editing-style" class="outline-3">
 <h3 id="a-better-hybrid-editing-style"><span class="section-number-3">3.5.</span> A better hybrid editing style</h3>
 <div class="outline-text-3" id="text-a-better-hybrid-editing-style">
@@ -700,14 +711,15 @@ To define these new variables use the <code>:variables</code> keyword. For examp
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq dotspacemacs-editing-style '(hybrid :variables
+<pre class="src src-emacs-lisp">(setq dotspacemacs-editing-style '(hybrid :variables
                                    hybrid-mode-enable-evilified-state t
                                    hybrid-mode-enable-hjkl-bindings t
                                    hybrid-mode-default-state 'normal))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-support-for-ivy" class="outline-3">
 <h3 id="support-for-ivy"><span class="section-number-3">3.6.</span> Support for Ivy</h3>
 <div class="outline-text-3" id="text-support-for-ivy">
@@ -728,6 +740,7 @@ enjoy it. Nice work guys!
 </p>
 </div>
 </div>
+
 <div id="outline-container-better-transient-states" class="outline-3">
 <h3 id="better-transient-states"><span class="section-number-3">3.7.</span> Better transient-states</h3>
 <div class="outline-text-3" id="text-better-transient-states">
@@ -744,6 +757,7 @@ the same documentation strings format everywhere.
 </p>
 </div>
 </div>
+
 <div id="outline-container-more-debugging-tools" class="outline-3">
 <h3 id="more-debugging-tools"><span class="section-number-3">3.8.</span> More debugging tools</h3>
 <div class="outline-text-3" id="text-more-debugging-tools">
@@ -787,6 +801,7 @@ command line parameters:
 </ul>
 </div>
 </div>
+
 <div id="outline-container-new-keyboard-layouts" class="outline-3">
 <h3 id="new-keyboard-layouts"><span class="section-number-3">3.9.</span> New keyboard layouts</h3>
 <div class="outline-text-3" id="text-new-keyboard-layouts">
@@ -802,6 +817,7 @@ information about layout definition.
 </p>
 </div>
 </div>
+
 <div id="outline-container-directory-and-file-local-variables" class="outline-3">
 <h3 id="directory-and-file-local-variables"><span class="section-number-3">3.10.</span> Directory and file local variables</h3>
 <div class="outline-text-3" id="text-directory-and-file-local-variables">
@@ -826,6 +842,7 @@ requirements.
 </p>
 </div>
 </div>
+
 <div id="outline-container-more-useful-abstraction" class="outline-3">
 <h3 id="more-useful-abstraction"><span class="section-number-3">3.11.</span> More useful abstraction</h3>
 <div class="outline-text-3" id="text-more-useful-abstraction">
@@ -839,7 +856,7 @@ Like text searching tools, there is now the concept of jump handlers, each mode
 can set a list of jump handlers and Spacemacs will try them in order to get you
 to a symbol definition. This new abstraction alows to merge the different
 jumping tools under the same key binding, for instance <code>dumb-jump</code>, <code>tags</code>
-etc&hellip;
+etc&#x2026;
 </p>
 
 <p>
@@ -848,6 +865,7 @@ REPL with <code>SPC a '</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-new-welcome-screen" class="outline-3">
 <h3 id="new-welcome-screen"><span class="section-number-3">3.12.</span> New welcome screen</h3>
 <div class="outline-text-3" id="text-new-welcome-screen">
@@ -866,9 +884,9 @@ of 7 items for the projects list:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq dotspacemacs-startup-lists '((recents  . 5)
+<pre class="src src-emacs-lisp">(setq dotspacemacs-startup-lists '((recents  . 5)
                                    (projects . 7)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -880,6 +898,7 @@ There are two new lists of items which can be displayed on the welcome screen:
 </ul>
 </div>
 </div>
+
 <div id="outline-container-about-spacemacs-update-notifications" class="outline-3">
 <h3 id="about-spacemacs-update-notifications"><span class="section-number-3">3.13.</span> About Spacemacs update notifications</h3>
 <div class="outline-text-3" id="text-about-spacemacs-update-notifications">
@@ -909,6 +928,7 @@ If you want automatic check of new version you have now to opt-in by setting
 </p>
 </div>
 </div>
+
 <div id="outline-container-a-new-community-document" class="outline-3">
 <h3 id="a-new-community-document"><span class="section-number-3">3.14.</span> A new community document</h3>
 <div class="outline-text-3" id="text-a-new-community-document">
@@ -919,6 +939,7 @@ list of the moderation actions taken by collaborators.
 </p>
 </div>
 </div>
+
 <div id="outline-container-the-spacemacs-shop" class="outline-3">
 <h3 id="the-spacemacs-shop"><span class="section-number-3">3.15.</span> The Spacemacs shop</h3>
 <div class="outline-text-3" id="text-the-spacemacs-shop">
@@ -934,10 +955,12 @@ will be available for women as well in the coming weeks!
 </div>
 </div>
 </div>
+
 <div id="outline-container-whats-next-" class="outline-2">
 <h2 id="whats-next-"><span class="section-number-2">4.</span> What's next ?</h2>
 <div class="outline-text-2" id="text-whats-next-">
 </div>
+
 <div id="outline-container-even-more-stability" class="outline-3">
 <h3 id="even-more-stability"><span class="section-number-3">4.1.</span> Even more stability</h3>
 <div class="outline-text-3" id="text-even-more-stability">
@@ -955,6 +978,7 @@ previous stable state if required.
 </p>
 </div>
 </div>
+
 <div id="outline-container-more-consistent-window-behaviour" class="outline-3">
 <h3 id="more-consistent-window-behaviour"><span class="section-number-3">4.2.</span> More consistent window behaviour</h3>
 <div class="outline-text-3" id="text-more-consistent-window-behaviour">
@@ -965,6 +989,7 @@ popular and I'm sure you'll like what it will bring to the Spacemacs experience.
 </p>
 </div>
 </div>
+
 <div id="outline-container-new-layers" class="outline-3">
 <h3 id="new-layers"><span class="section-number-3">4.3.</span> New layers</h3>
 <div class="outline-text-3" id="text-new-layers">
@@ -977,6 +1002,7 @@ new layers in order to speed up the merge so you can expect more new layers for
 </div>
 </div>
 </div>
+
 <div id="outline-container-a-few-thanks" class="outline-2">
 <h2 id="a-few-thanks"><span class="section-number-2">5.</span> A few thanks</h2>
 <div class="outline-text-2" id="text-a-few-thanks">
@@ -1006,7 +1032,7 @@ of <code>evil</code>.</li>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Go layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -264,10 +263,11 @@
 </div>
 </div>
 
-<div id="org53163fc" class="figure">
+<div id="org1ce269f" class="figure">
 <p><img src="img/go.png" alt="go.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -275,6 +275,7 @@
 This layer adds extensive support for the <a href="https://golang.org">Go</a> programming language.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -295,10 +296,12 @@ This layer adds extensive support for the <a href="https://golang.org">Go</a> pr
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
 </div>
+
 <div id="outline-container-layer" class="outline-3">
 <h3 id="layer"><span class="section-number-3">2.1.</span> Layer</h3>
 <div class="outline-text-3" id="text-layer">
@@ -308,6 +311,7 @@ add <code>go</code> to the existing <code>dotspacemacs-configuration-layers</cod
 </p>
 </div>
 </div>
+
 <div id="outline-container-choosing-a-backend" class="outline-3">
 <h3 id="choosing-a-backend"><span class="section-number-3">2.2.</span> Choosing a backend</h3>
 <div class="outline-text-3" id="text-choosing-a-backend">
@@ -327,6 +331,7 @@ For best results, make sure that the <code>auto-completion</code> and <code>synt
 layers are enabled as well.
 </p>
 </div>
+
 <div id="outline-container-lsp-gopls" class="outline-4">
 <h4 id="lsp-gopls"><span class="section-number-4">2.2.1.</span> LSP (gopls)</h4>
 <div class="outline-text-4" id="text-lsp-gopls">
@@ -354,8 +359,8 @@ To choose this backend set the layer variable <code>go-backend</code>:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(go :variables go-backend 'lsp)
-</code></pre>
+<pre class="src src-elisp">(go :variables go-backend 'lsp)
+</pre>
 </div>
 
 <p>
@@ -365,10 +370,11 @@ prepared you can simply run below command to install:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>GO111MODULE=on go install golang.org/x/tools/gopls@latest
-</code></pre>
+<pre class="src src-sh">GO111MODULE=on go install golang.org/x/tools/gopls@latest
+</pre>
 </div>
 </div>
+
 <ol class="org-ol">
 <li><a id="debugger"></a>Debugger<br />
 <div class="outline-text-5" id="text-debugger">
@@ -381,6 +387,7 @@ see the <a href="https://github.com/syl20bnr/spacemacs/tree/develop/layers/%2Bto
 </li>
 </ol>
 </div>
+
 <div id="outline-container-go-mode-deprecated" class="outline-4">
 <h4 id="go-mode-deprecated"><span class="section-number-4">2.2.2.</span> go-mode (deprecated)</h4>
 <div class="outline-text-4" id="text-go-mode-deprecated">
@@ -394,8 +401,8 @@ To choose it nevertheless set the layer variable <code>go-backend</code>:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(go :variables go-backend 'go-mode)
-</code></pre>
+<pre class="src src-elisp">(go :variables go-backend 'go-mode)
+</pre>
 </div>
 
 <p>
@@ -403,11 +410,12 @@ You will also need the following dependencies for auto-completion:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>go install github.com/mdempsky/gocode@latest
+<pre class="src src-sh">go install github.com/mdempsky/gocode@latest
 go install github.com/zmb3/gogetdoc@latest
-</code></pre>
+</pre>
 </div>
 </div>
+
 <ol class="org-ol">
 <li><a id="documentation-lookup-binary"></a>Documentation lookup binary<br />
 <div class="outline-text-5" id="text-documentation-lookup-binary">
@@ -430,8 +438,8 @@ the layer variable:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables godoc-at-point-function 'godoc-gogetdoc)
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables godoc-at-point-function 'godoc-gogetdoc)
+</pre>
 </div>
 
 <p>
@@ -451,6 +459,7 @@ file change.</li>
 </ol>
 </div>
 </div>
+
 <div id="outline-container-binary-dependencies" class="outline-3">
 <h3 id="binary-dependencies"><span class="section-number-3">2.3.</span> Binary dependencies</h3>
 <div class="outline-text-3" id="text-binary-dependencies">
@@ -460,7 +469,7 @@ language backend, most are installed directly via <code>go get</code>:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>GO111MODULE=on CGO_ENABLED=0 go install -v -trimpath -ldflags '-s -w' github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest
+<pre class="src src-sh">GO111MODULE=on CGO_ENABLED=0 go install -v -trimpath -ldflags '-s -w' github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest
 go install golang.org/x/tools/cmd/godoc@latest
 go install golang.org/x/tools/cmd/goimports@latest
 go install golang.org/x/tools/cmd/gorename@latest
@@ -472,15 +481,17 @@ go install github.com/godoctor/godoctor@latest
 go install github.com/haya14busa/gopkgs/cmd/gopkgs@latest
 go install github.com/josharian/impl@latest
 go install github.com/rogpeppe/godef@latest
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">3.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
 </div>
+
 <div id="outline-container-execution" class="outline-3">
 <h3 id="execution"><span class="section-number-3">3.1.</span> Execution</h3>
 <div class="outline-text-3" id="text-execution">
@@ -491,8 +502,8 @@ command or run with environment variables, set the layer variable
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-run-command "ENV_VAR=foo go run")
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-run-command "ENV_VAR=foo go run")
+</pre>
 </div>
 
 <p>
@@ -501,13 +512,14 @@ To run the current <code>main</code> package with command line arguments, set th
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>// Local Variables:
+<pre class="src src-emacs-lisp">// Local Variables:
 // go-run-args: "--output run.log"
 // End:
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-indentation" class="outline-3">
 <h3 id="indentation"><span class="section-number-3">3.2.</span> Indentation</h3>
 <div class="outline-text-3" id="text-indentation">
@@ -517,8 +529,8 @@ the layer variable <code>go-tab-width</code>, e.g.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-tab-width 4)
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-tab-width 4)
+</pre>
 </div>
 
 <p>
@@ -527,11 +539,12 @@ conflicts, i.e.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-tab-width nil)
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-tab-width nil)
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-autoformat" class="outline-3">
 <h3 id="autoformat"><span class="section-number-3">3.3.</span> Autoformat</h3>
 <div class="outline-text-3" id="text-autoformat">
@@ -540,8 +553,8 @@ To run <code>gofmt</code> before save, set the value to a non-nil, i.e.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-format-before-save t)
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-format-before-save t)
+</pre>
 </div>
 
 <p>
@@ -549,11 +562,12 @@ To use a different formatter, set the value of <code>gofmt-command</code>, e.g.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables gofmt-command "goimports")
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables gofmt-command "goimports")
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-linting" class="outline-3">
 <h3 id="linting"><span class="section-number-3">3.4.</span> Linting</h3>
 <div class="outline-text-3" id="text-linting">
@@ -562,8 +576,8 @@ If you wish to use <code>golangci-lint</code>, set the following layer variable 
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-use-golangci-lint t)
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-use-golangci-lint t)
+</pre>
 </div>
 
 <p>
@@ -596,6 +610,7 @@ to fix these.
 </p>
 </div>
 </div>
+
 <div id="outline-container-tests" class="outline-3">
 <h3 id="tests"><span class="section-number-3">3.5.</span> Tests</h3>
 <div class="outline-text-3" id="text-tests">
@@ -618,8 +633,8 @@ command or test with environment variables, set the layer variable
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-test-command "ENV_VAR=foo go test")
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-test-command "ENV_VAR=foo go test")
+</pre>
 </div>
 
 <p>
@@ -627,11 +642,12 @@ To provide additional arguments to <code>go test</code>, specify <code>go-use-te
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-use-test-args "-race -timeout 10s")
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-use-test-args "-race -timeout 10s")
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-coverage" class="outline-3">
 <h3 id="coverage"><span class="section-number-3">3.6.</span> Coverage</h3>
 <div class="outline-text-3" id="text-coverage">
@@ -642,6 +658,7 @@ The default value is <code>display-buffer-reuse-window</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-guru" class="outline-3">
 <h3 id="guru"><span class="section-number-3">3.7.</span> Guru</h3>
 <div class="outline-text-3" id="text-guru">
@@ -653,6 +670,7 @@ prefix it with <code>-</code> to exclude a package from searching.
 </p>
 </div>
 </div>
+
 <div id="outline-container-debug" class="outline-3">
 <h3 id="debug"><span class="section-number-3">3.8.</span> Debug</h3>
 <div class="outline-text-3" id="text-debug">
@@ -669,16 +687,18 @@ integration <code>dap-go,</code> to do so set the layer variable <code>go-dap-mo
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(go :variables go-dap-mode 'dap-go)
-</code></pre>
+<pre class="src src-emacs-lisp">(go :variables go-dap-mode 'dap-go)
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
 </div>
+
 <div id="outline-container-go-commands-start-with-m" class="outline-3">
 <h3 id="go-commands-start-with-m"><span class="section-number-3">4.1.</span> Go commands (start with <code>m</code>):</h3>
 <div class="outline-text-3" id="text-go-commands-start-with-m">
@@ -810,6 +830,7 @@ integration <code>dap-go,</code> to do so set the layer variable <code>go-dap-mo
 </table>
 </div>
 </div>
+
 <div id="outline-container-go-guru" class="outline-3">
 <h3 id="go-guru"><span class="section-number-3">4.2.</span> Go Guru</h3>
 <div class="outline-text-3" id="text-go-guru">
@@ -891,6 +912,7 @@ integration <code>dap-go,</code> to do so set the layer variable <code>go-dap-mo
 </table>
 </div>
 </div>
+
 <div id="outline-container-refactoring" class="outline-3">
 <h3 id="refactoring"><span class="section-number-3">4.3.</span> Refactoring</h3>
 <div class="outline-text-3" id="text-refactoring">
@@ -961,7 +983,7 @@ integration <code>dap-go,</code> to do so set the layer variable <code>go-dap-mo
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

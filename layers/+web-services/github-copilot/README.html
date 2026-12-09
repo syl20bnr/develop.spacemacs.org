@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:36 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>GitHub Copilot layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -259,6 +258,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -271,6 +271,7 @@ It provides code completion, chat-based AI interaction, and a powerful
 framework for integrating external AI tools and models.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -284,6 +285,7 @@ run commands, interact with the filesystem, and more. [EXPERIMENTAL]</li>
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -293,6 +295,7 @@ add `github-copilot` to the existing `dotspacemacs-configuration-layers` list in
 file.
 </p>
 </div>
+
 <div id="outline-container-prerequisites" class="outline-3">
 <h3 id="prerequisites"><span class="section-number-3">2.1.</span> Prerequisites</h3>
 <div class="outline-text-3" id="text-prerequisites">
@@ -307,8 +310,8 @@ installed manually with:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>$ npm install -g @github/copilot-language-server
-</code></pre>
+<pre class="src src-sh">$ npm install -g @github/copilot-language-server
+</pre>
 </div>
 
 <p>
@@ -316,8 +319,8 @@ Or, you can install it from within Emacs:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>SPC SPC copilot-install-server
-</code></pre>
+<pre class="src src-elisp">SPC SPC copilot-install-server
+</pre>
 </div></li>
 
 <li><p>
@@ -340,13 +343,14 @@ is a Node.js package.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>$ npm install -g @modelcontextprotocol/server-filesystem
-</code></pre>
+<pre class="src src-sh">$ npm install -g @modelcontextprotocol/server-filesystem
+</pre>
 </div></li>
 </ol>
 </div>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">3.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
@@ -359,6 +363,7 @@ The Copilot service must be logged into.
 time it is started.</li>
 </ul>
 </div>
+
 <div id="outline-container-git-commit-messages" class="outline-3">
 <h3 id="git-commit-messages"><span class="section-number-3">3.1.</span> Git Commit Messages</h3>
 <div class="outline-text-3" id="text-git-commit-messages">
@@ -368,6 +373,7 @@ a commit buffer (e.g., via Magit). You can choose between two styles by
 setting the `github-copilot-enable-commit-messages` variable.
 </p>
 </div>
+
 <div id="outline-container-the-golem-standard-preferred" class="outline-4">
 <h4 id="the-golem-standard-preferred"><span class="section-number-4">3.1.1.</span> The G.O.L.E.M. Standard (Preferred)</h4>
 <div class="outline-text-4" id="text-the-golem-standard-preferred">
@@ -387,12 +393,13 @@ Set the variable to <code>'golem</code> to enable this mode:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(github-copilot :variables
+<pre class="src src-elisp">(github-copilot :variables
                 github-copilot-enable-commit-messages 'golem)
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-standard-copilot-style" class="outline-4">
 <h4 id="standard-copilot-style"><span class="section-number-4">3.1.2.</span> Standard Copilot Style</h4>
 <div class="outline-text-4" id="text-standard-copilot-style">
@@ -402,9 +409,9 @@ variable to <code>t</code>.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(github-copilot :variables
+<pre class="src src-elisp">(github-copilot :variables
                 github-copilot-enable-commit-messages t)
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -414,6 +421,7 @@ manually within a Git commit buffer.
 </div>
 </div>
 </div>
+
 <div id="outline-container-mcp--tool-integration-manual-setup-required" class="outline-3">
 <h3 id="mcp--tool-integration-manual-setup-required"><span class="section-number-3">3.2.</span> MCP / Tool Integration (Manual Setup Required)</h3>
 <div class="outline-text-3" id="text-mcp--tool-integration-manual-setup-required">
@@ -434,6 +442,7 @@ function in your `~/.spacemacs` file <b>after</b> the `mcp-hub` package
 is loaded.
 </p>
 </div>
+
 <div id="outline-container-example-enabling-the-filesystem-server-" class="outline-4">
 <h4 id="example-enabling-the-filesystem-server-"><span class="section-number-4">3.2.1.</span> Example: Enabling the Filesystem Server <b>*</b></h4>
 <div class="outline-text-4" id="text-example-enabling-the-filesystem-server-">
@@ -443,8 +452,8 @@ First, install the server (this requires Node.js / `npx`):
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>$ npm install -g @modelcontextprotocol/server-filesystem
-</code></pre>
+<pre class="src src-sh">$ npm install -g @modelcontextprotocol/server-filesystem
+</pre>
 </div></li>
 
 <li><p>
@@ -452,7 +461,7 @@ Then, add the following code to your `dotspacemacs/user-config`:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(defun dotspacemacs/user-config ()
+<pre class="src src-elisp">(defun dotspacemacs/user-config ()
   ;; ...
   (with-eval-after-load 'mcp-hub
     ;; This list is the "Single Source of Truth"
@@ -467,11 +476,12 @@ Then, add the following code to your `dotspacemacs/user-config`:
     ;; We must also tell the mcp-hub to use this new list
     (setq mcp-hub-servers github-copilot-mcp-servers))
   )
-</code></pre>
+</pre>
 </div></li>
 </ol>
 </div>
 </div>
+
 <div id="outline-container-finding-more-servers-" class="outline-4">
 <h4 id="finding-more-servers-"><span class="section-number-4">3.2.2.</span> Finding More Servers <b>*</b></h4>
 <div class="outline-text-4" id="text-finding-more-servers-">
@@ -487,10 +497,12 @@ Ollama instance). You can find more servers to install and use here:
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
 </div>
+
 <div id="outline-container-general" class="outline-3">
 <h3 id="general"><span class="section-number-3">4.1.</span> General</h3>
 <div class="outline-text-3" id="text-general">
@@ -542,6 +554,7 @@ Ollama instance). You can find more servers to install and use here:
 </table>
 </div>
 </div>
+
 <div id="outline-container-in-chat" class="outline-3">
 <h3 id="in-chat"><span class="section-number-3">4.2.</span> In Chat</h3>
 <div class="outline-text-3" id="text-in-chat">
@@ -597,7 +610,7 @@ Ollama instance). You can find more servers to install and use here:
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:36</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
