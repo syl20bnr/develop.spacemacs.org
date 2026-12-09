@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Spell Checking layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -248,6 +247,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -255,6 +255,7 @@
 This layer provides spell checking capabilities to Spacemacs.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -267,10 +268,12 @@ This layer provides spell checking capabilities to Spacemacs.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
 </div>
+
 <div id="outline-container-layer" class="outline-3">
 <h3 id="layer"><span class="section-number-3">2.1.</span> Layer</h3>
 <div class="outline-text-3" id="text-layer">
@@ -281,6 +284,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-spell-checker-configuration" class="outline-3">
 <h3 id="spell-checker-configuration"><span class="section-number-3">2.2.</span> Spell Checker Configuration</h3>
 <div class="outline-text-3" id="text-spell-checker-configuration">
@@ -295,6 +299,7 @@ also use the key binding <code>SPC S d</code>).
 </p>
 </div>
 </div>
+
 <div id="outline-container-disabling-by-default" class="outline-3">
 <h3 id="disabling-by-default"><span class="section-number-3">2.3.</span> Disabling by default</h3>
 <div class="outline-text-3" id="text-disabling-by-default">
@@ -305,12 +310,13 @@ toggled off with <code>SPC t S</code>. You can default this to off by setting th
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((spell-checking :variables spell-checking-enable-by-default nil)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enabling-auto-dictionary-mode" class="outline-3">
 <h3 id="enabling-auto-dictionary-mode"><span class="section-number-3">2.4.</span> Enabling auto-dictionary-mode</h3>
 <div class="outline-text-3" id="text-enabling-auto-dictionary-mode">
@@ -322,9 +328,9 @@ the variable <code>spell-checking-enable-auto-dictionary</code> to something oth
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((spell-checking :variables spell-checking-enable-auto-dictionary t)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -427,6 +433,7 @@ currently supported language:
 </table>
 </div>
 </div>
+
 <div id="outline-container-enabling-multi-dictionary-support-with-hunspell" class="outline-3">
 <h3 id="enabling-multi-dictionary-support-with-hunspell"><span class="section-number-3">2.5.</span> Enabling multi-dictionary support with hunspell</h3>
 <div class="outline-text-3" id="text-enabling-multi-dictionary-support-with-hunspell">
@@ -439,14 +446,14 @@ file:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(with-eval-after-load "ispell"
+<pre class="src src-emacs-lisp">(with-eval-after-load "ispell"
     (setq ispell-program-name "hunspell")
     ;; ispell-set-spellchecker-params has to be called
     ;; before ispell-hunspell-add-multi-dic will work
     (ispell-set-spellchecker-params)
     (ispell-hunspell-add-multi-dic "pl_PL,en_GB")
     (setq ispell-dictionary "pl_PL,en_GB"))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -455,6 +462,7 @@ tested with version coming from Emacs 25.2 repository.
 </p>
 </div>
 </div>
+
 <div id="outline-container-enable-auto-completion-popup" class="outline-3">
 <h3 id="enable-auto-completion-popup"><span class="section-number-3">2.6.</span> Enable auto-completion popup</h3>
 <div class="outline-text-3" id="text-enable-auto-completion-popup">
@@ -464,13 +472,14 @@ set the layer variable <code>enable-flyspell-auto-completion</code> to t:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((spell-checking :variables enable-flyspell-auto-completion t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">3.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -546,6 +555,7 @@ set the layer variable <code>enable-flyspell-auto-completion</code> to t:
 </tbody>
 </table>
 </div>
+
 <div id="outline-container-spell-checking-transient-state" class="outline-3">
 <h3 id="spell-checking-transient-state"><span class="section-number-3">3.1.</span> Spell Checking Transient-state</h3>
 <div class="outline-text-3" id="text-spell-checking-transient-state">
@@ -628,6 +638,7 @@ set the layer variable <code>enable-flyspell-auto-completion</code> to t:
 </div>
 </div>
 </div>
+
 <div id="outline-container-known-issues" class="outline-2">
 <h2 id="known-issues"><span class="section-number-2">4.</span> Known issues</h2>
 <div class="outline-text-2" id="text-known-issues">
@@ -642,7 +653,7 @@ disable it.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

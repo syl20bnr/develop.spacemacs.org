@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Clojure layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -319,6 +318,7 @@
 <p>
 <img src="img/clojure.png" alt="clojure.png" /> <img src="img/cider.png" alt="cider.png" />
 </p>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -327,6 +327,7 @@ This layer adds support for <a href="https://clojure.org/">Clojure</a> language 
 and a full suite of tooling for Clojure development.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -341,6 +342,7 @@ and a full suite of tooling for Clojure development.
 <li>Linting via <a href="https://github.com/borkdude/clj-kondo">clj-kondo</a> (<a href="https://github.com/candid82/joker">joker</a> and <a href="https://github.com/clojure-emacs/squiggly-clojure">squiggly-clojure</a> also available)</li>
 </ul>
 </div>
+
 <div id="outline-container-related-layers" class="outline-4">
 <h4 id="related-layers"><span class="section-number-4">1.1.1.</span> Related layers</h4>
 <div class="outline-text-4" id="text-related-layers">
@@ -354,6 +356,7 @@ The following Spacemacs layers should also be added for a complete experience.
 </ul>
 </div>
 </div>
+
 <div id="outline-container-other-optional-features" class="outline-4">
 <h4 id="other-optional-features"><span class="section-number-4">1.1.2.</span> Other optional features</h4>
 <div class="outline-text-4" id="text-other-optional-features">
@@ -363,6 +366,7 @@ The following Spacemacs layers should also be added for a complete experience.
 </ul>
 </div>
 </div>
+
 <div id="outline-container-references" class="outline-4">
 <h4 id="references"><span class="section-number-4">1.1.3.</span> References</h4>
 <div class="outline-text-4" id="text-references">
@@ -374,6 +378,7 @@ The following Spacemacs layers should also be added for a complete experience.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -383,6 +388,7 @@ Spacemacs will prompt to install the Clojure layer automatically when opening a 
 Restarting Spacemacs, <code>SPC q r</code>, is recommended to ensure all changes are loaded.
 </p>
 </div>
+
 <div id="outline-container-add-the-clojure-layer-manually" class="outline-3">
 <h3 id="add-the-clojure-layer-manually"><span class="section-number-3">2.1.</span> Add the Clojure Layer manually</h3>
 <div class="outline-text-3" id="text-add-the-clojure-layer-manually">
@@ -392,6 +398,7 @@ Edit the <code>~/.spacemacs</code> file and add the word <code>clojure</code> to
 </p>
 </div>
 </div>
+
 <div id="outline-container-pretty-symbols" class="outline-3">
 <h3 id="pretty-symbols"><span class="section-number-3">2.2.</span> Pretty Symbols</h3>
 <div class="outline-text-3" id="text-pretty-symbols">
@@ -406,8 +413,8 @@ To enable this feature, add the following snippet to the
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq clojure-enable-fancify-symbols t)
-</code></pre>
+<pre class="src src-emacs-lisp">(setq clojure-enable-fancify-symbols t)
+</pre>
 </div>
 
 <p>
@@ -415,12 +422,13 @@ Or set this variable when loading the configuration layer:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
 '((clojure :variables clojure-enable-fancify-symbols t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-optional-lsp-server" class="outline-3">
 <h3 id="optional-lsp-server"><span class="section-number-3">2.3.</span> Optional LSP server</h3>
 <div class="outline-text-3" id="text-optional-lsp-server">
@@ -443,9 +451,9 @@ in your dotfile:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
 '((clojure :variables clojure-backend 'lsp)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -463,12 +471,13 @@ backend explicitly:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
 '((clojure :variables clojure-backend 'cider)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enabling-automatic-linting" class="outline-3">
 <h3 id="enabling-automatic-linting"><span class="section-number-3">2.4.</span> Enabling Automatic Linting</h3>
 <div class="outline-text-3" id="text-enabling-automatic-linting">
@@ -489,6 +498,7 @@ added to the development dependencies of your projects or build tool when using
 <code>cider-connect</code>.
 </p>
 </div>
+
 <div id="outline-container-enable-clj-kondo-linter" class="outline-4">
 <h4 id="enable-clj-kondo-linter"><span class="section-number-4">2.4.1.</span> Enable clj-kondo linter</h4>
 <div class="outline-text-4" id="text-enable-clj-kondo-linter">
@@ -504,7 +514,7 @@ to your Spacemacs configuration:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Witout any variables your configuration would just include clojure
+<pre class="src src-emacs-lisp">;; Witout any variables your configuration would just include clojure
 dotspacemacs-configuration-layers
 '(...
   clojure
@@ -517,10 +527,11 @@ dotspacemacs-configuration-layers
   (clojure :variables
            clojure-enable-linters 'clj-kondo)
   )
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enable-joker-linter" class="outline-4">
 <h4 id="enable-joker-linter"><span class="section-number-4">2.4.2.</span> Enable joker linter</h4>
 <div class="outline-text-4" id="text-enable-joker-linter">
@@ -536,7 +547,7 @@ to your Spacemacs configuration:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Witout any variables your configuration would just include clojure
+<pre class="src src-emacs-lisp">;; Witout any variables your configuration would just include clojure
 dotspacemacs-configuration-layers
 '(...
   clojure
@@ -549,10 +560,11 @@ dotspacemacs-configuration-layers
   (clojure :variables
            clojure-enable-linters 'joker)
   )
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enable-squiggly-linter" class="outline-4">
 <h4 id="enable-squiggly-linter"><span class="section-number-4">2.4.3.</span> Enable Squiggly linter</h4>
 <div class="outline-text-4" id="text-enable-squiggly-linter">
@@ -574,7 +586,7 @@ Enable the squiggly (eastwood, kibit and core.typed) automatic linter in Spacema
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Without any variables your configuration would just include Clojure
+<pre class="src src-emacs-lisp">;; Without any variables your configuration would just include Clojure
 dotspacemacs-configuration-layers
 '(...
   clojure
@@ -588,7 +600,7 @@ dotspacemacs-configuration-layers
              clojure-enable-linters 'squiggly)
     )
 
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -596,6 +608,7 @@ Troubleshooting: please read <a href="https://github.com/clojure-emacs/squiggly-
 </p>
 </div>
 </div>
+
 <div id="outline-container-enable-multiple-linters" class="outline-4">
 <h4 id="enable-multiple-linters"><span class="section-number-4">2.4.4.</span> Enable multiple linters</h4>
 <div class="outline-text-4" id="text-enable-multiple-linters">
@@ -604,7 +617,7 @@ You can choose to enable multiple linters and have them all run together. This g
 </p>
 
 <p>
-You will need to follow their individual install instructions first, to get all their necessary binaries and configs on the system PATH that <code>spacemacs.env</code> includes. Please refer to their individual Enable &hellip; linter section respectively.
+You will need to follow their individual install instructions first, to get all their necessary binaries and configs on the system PATH that <code>spacemacs.env</code> includes. Please refer to their individual Enable &#x2026; linter section respectively.
 </p>
 
 <p>
@@ -612,7 +625,7 @@ Once all the linters you want to enable are installed, you simply need to specif
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Witout any variables your configuration would just include clojure
+<pre class="src src-emacs-lisp">;; Witout any variables your configuration would just include clojure
 dotspacemacs-configuration-layers
 '(...
   clojure
@@ -625,10 +638,11 @@ dotspacemacs-configuration-layers
   (clojure :variables
            clojure-enable-linters '(clj-kondo joker))
   )
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enable-clojure-fancify-symbols" class="outline-4">
 <h4 id="enable-clojure-fancify-symbols"><span class="section-number-4">2.4.5.</span> Enable Clojure fancify Symbols</h4>
 <div class="outline-text-4" id="text-enable-clojure-fancify-symbols">
@@ -647,8 +661,8 @@ To enable this feature, add the following snippet to the
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq clojure-enable-fancify-symbols t)
-</code></pre>
+<pre class="src src-emacs-lisp">(setq clojure-enable-fancify-symbols t)
+</pre>
 </div>
 
 <p>
@@ -656,12 +670,13 @@ Or set this variable when loading the configuration layer:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
 '((clojure :variables clojure-enable-fancify-symbols t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-enabling-sayid-or-clj-refactor" class="outline-4">
 <h4 id="enabling-sayid-or-clj-refactor"><span class="section-number-4">2.4.6.</span> Enabling sayid or clj-refactor</h4>
 <div class="outline-text-4" id="text-enabling-sayid-or-clj-refactor">
@@ -681,7 +696,7 @@ In your Spacemacs configuration:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; before
+<pre class="src src-emacs-lisp">;; before
 dotspacemacs-configuration-layers
 '(...
   clojure
@@ -694,7 +709,7 @@ dotspacemacs-configuration-layers
            clojure-enable-sayid t
            clojure-enable-clj-refactor t)
   )
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -709,6 +724,7 @@ packages first and restart Spacemacs to see if the error persists.
 </div>
 </div>
 </div>
+
 <div id="outline-container-enabling-kaocha-runner" class="outline-3">
 <h3 id="enabling-kaocha-runner"><span class="section-number-3">2.5.</span> Enabling Kaocha Runner</h3>
 <div class="outline-text-3" id="text-enabling-kaocha-runner">
@@ -722,9 +738,9 @@ in your dotfile:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
 '((clojure :variables clojure-enable-kaocha-runner t)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -733,8 +749,8 @@ Leiningen dev profile dependency
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>:profiles {:dev {:dependencies [[lambdaisland/kaocha "1.60.977"]]}}
-</code></pre>
+<pre class="src src-emacs-lisp">:profiles {:dev {:dependencies [[lambdaisland/kaocha "1.60.977"]]}}
+</pre>
 </div>
 
 <p>
@@ -742,8 +758,8 @@ or a Clojure CLI alias in a project deps.edn or user wide deps.edn file
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>:lib/kaocha {:extra-deps {lambdaisland/kaocha {:mvn/version "1.60.977"}}}
-</code></pre>
+<pre class="src src-emacs-lisp">:lib/kaocha {:extra-deps {lambdaisland/kaocha {:mvn/version "1.60.977"}}}
+</pre>
 </div>
 
 <p>
@@ -752,6 +768,7 @@ or a Clojure CLI alias in a project deps.edn or user wide deps.edn file
 </div>
 </div>
 </div>
+
 <div id="outline-container-usage" class="outline-2">
 <h2 id="usage"><span class="section-number-2">3.</span> Usage</h2>
 <div class="outline-text-2" id="text-usage">
@@ -760,6 +777,7 @@ Read the key bindings section to see all the functionality available, or simply
 use the <code>,</code> or <code>SPC m</code> to open the which-key menu for the Clojure layer.
 </p>
 </div>
+
 <div id="outline-container-starting-a-repl-from-spacemacs" class="outline-3">
 <h3 id="starting-a-repl-from-spacemacs"><span class="section-number-3">3.1.</span> Starting a REPL from Spacemacs</h3>
 <div class="outline-text-3" id="text-starting-a-repl-from-spacemacs">
@@ -795,6 +813,7 @@ the source code buffer). <code>, s a</code> will switch between REPL and source 
 opening the REPL buffer if not already shown.
 </p>
 </div>
+
 <div id="outline-container-troubleshooting" class="outline-4">
 <h4 id="troubleshooting"><span class="section-number-4">3.1.1.</span> Troubleshooting</h4>
 <div class="outline-text-4" id="text-troubleshooting">
@@ -815,6 +834,7 @@ and <a href="https://clojurians.slack.com/messages/spacemacs">#spacemacs channel
 </div>
 </div>
 </div>
+
 <div id="outline-container-connecting-to-a-clojure-repl-outside-of-emacs" class="outline-3">
 <h3 id="connecting-to-a-clojure-repl-outside-of-emacs"><span class="section-number-3">3.2.</span> Connecting to a Clojure REPL outside of Emacs</h3>
 <div class="outline-text-3" id="text-connecting-to-a-clojure-repl-outside-of-emacs">
@@ -852,6 +872,7 @@ sure the necessary dependencies are present, and the necessary nREPL middlewares
 are enabled.
 </p>
 </div>
+
 <div id="outline-container-quick-start-with-boot" class="outline-4">
 <h4 id="quick-start-with-boot"><span class="section-number-4">3.2.1.</span> Quick Start with boot</h4>
 <div class="outline-text-4" id="text-quick-start-with-boot">
@@ -862,7 +883,7 @@ Create a file <code>~/.boot/profile.boot</code> with the following content:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-clojure"><code>(require 'boot.repl)
+<pre class="src src-clojure">(require 'boot.repl)
 
 (swap! boot.repl/*default-dependencies* conj
        ;; When running an older version of CIDER (pre 0.18), use the
@@ -880,11 +901,12 @@ Create a file <code>~/.boot/profile.boot</code> with the following content:
        'cider.nrepl/cider-middleware
        'refactor-nrepl.middleware/wrap-refactor
        'com.billpiel.sayid.nrepl-middleware/wrap-sayid)
-</code></pre>
+</pre>
 </div></li>
 </ul>
 </div>
 </div>
+
 <div id="outline-container-quick-start-with-lein" class="outline-4">
 <h4 id="quick-start-with-lein"><span class="section-number-4">3.2.2.</span> Quick Start with lein</h4>
 <div class="outline-text-4" id="text-quick-start-with-lein">
@@ -895,7 +917,7 @@ Create a file <code>~/.lein/profiles.clj</code> with the following content:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-clojure"><code>{:repl
+<pre class="src src-clojure">{:repl
  {:plugins [;; When running an older version of CIDER (pre 0.18), use the
             ;; version that best matches M-x cider-version. For versions since
             ;; 0.18.0 use whatever version is the most recent.
@@ -913,11 +935,12 @@ Create a file <code>~/.lein/profiles.clj</code> with the following content:
   {:nrepl-middleware [refactor-nrepl.middleware/wrap-refactor ;; clj-refactor
                       com.billpiel.sayid.nrepl-middleware/wrap-sayid ;; sayid
                       ]}}}
-</code></pre>
+</pre>
 </div></li>
 </ul>
 </div>
 </div>
+
 <div id="outline-container-more-details" class="outline-4">
 <h4 id="more-details"><span class="section-number-4">3.2.3.</span> More details</h4>
 <div class="outline-text-4" id="text-more-details">
@@ -931,6 +954,7 @@ More info regarding installation of nREPL middleware can be found here:
 </div>
 </div>
 </div>
+
 <div id="outline-container-managing-repl-connections" class="outline-3">
 <h3 id="managing-repl-connections"><span class="section-number-3">3.3.</span> Managing REPL connections</h3>
 <div class="outline-text-3" id="text-managing-repl-connections">
@@ -950,6 +974,7 @@ See REPL connections in the key bindings section for all the commands.
 </p>
 </div>
 </div>
+
 <div id="outline-container-advanced-help" class="outline-3">
 <h3 id="advanced-help"><span class="section-number-3">3.4.</span> Advanced help</h3>
 <div class="outline-text-3" id="text-advanced-help">
@@ -970,6 +995,7 @@ NOTE: If helm is not used, then <code>cider-apropos</code> and <code>cider-cheat
 </p>
 </div>
 </div>
+
 <div id="outline-container-structuraly-safe-editing" class="outline-3">
 <h3 id="structuraly-safe-editing"><span class="section-number-3">3.5.</span> Structuraly safe editing</h3>
 <div class="outline-text-3" id="text-structuraly-safe-editing">
@@ -988,8 +1014,8 @@ in the <code>dotspacemacs/user-config</code> function of your .spacemacs file
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(spacemacs/toggle-evil-safe-lisp-structural-editing-on-register-hook-clojure-mode)
-</code></pre>
+<pre class="src src-emacs-lisp">(spacemacs/toggle-evil-safe-lisp-structural-editing-on-register-hook-clojure-mode)
+</pre>
 </div>
 
 <p>
@@ -997,8 +1023,8 @@ Or enable safe structural editing for all supported modes:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(spacemacs/toggle-evil-safe-lisp-structural-editing-on-register-hooks)
-</code></pre>
+<pre class="src src-emacs-lisp">(spacemacs/toggle-evil-safe-lisp-structural-editing-on-register-hooks)
+</pre>
 </div>
 
 <p>
@@ -1007,10 +1033,12 @@ When enabled the symbol <code>🆂</code> will display in the mode-line.
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
 </div>
+
 <div id="outline-container-working-with-clojure-files-barfage-slurpage--more" class="outline-3">
 <h3 id="working-with-clojure-files-barfage-slurpage--more"><span class="section-number-3">4.1.</span> Working with clojure files (barfage, slurpage &amp; more)</h3>
 <div class="outline-text-3" id="text-working-with-clojure-files-barfage-slurpage--more">
@@ -1026,10 +1054,12 @@ As this state works the same for all files, the documentation is in global
 </p>
 </div>
 </div>
+
 <div id="outline-container-leader" class="outline-3">
 <h3 id="leader"><span class="section-number-3">4.2.</span> Leader</h3>
 <div class="outline-text-3" id="text-leader">
 </div>
+
 <div id="outline-container-shortcuts" class="outline-4">
 <h4 id="shortcuts"><span class="section-number-4">4.2.1.</span> Shortcuts</h4>
 <div class="outline-text-4" id="text-shortcuts">
@@ -1065,6 +1095,7 @@ Shortcut key bindings for regularly used commands.
 </table>
 </div>
 </div>
+
 <div id="outline-container-managing-repl-connections-1" class="outline-4">
 <h4 id="managing-repl-connections-1"><span class="section-number-4">4.2.2.</span> Managing REPL connections</h4>
 <div class="outline-text-4" id="text-managing-repl-connections-1">
@@ -1150,6 +1181,7 @@ Managing CIDER REPL connections and sessions
 </table>
 </div>
 </div>
+
 <div id="outline-container-documentation" class="outline-4">
 <h4 id="documentation"><span class="section-number-4">4.2.3.</span> Documentation</h4>
 <div class="outline-text-4" id="text-documentation">
@@ -1216,6 +1248,7 @@ Managing CIDER REPL connections and sessions
 </table>
 </div>
 </div>
+
 <div id="outline-container-evaluation" class="outline-4">
 <h4 id="evaluation"><span class="section-number-4">4.2.4.</span> Evaluation</h4>
 <div class="outline-text-4" id="text-evaluation">
@@ -1351,6 +1384,7 @@ Evaluate Clojure code in the source code buffer
 </table>
 </div>
 </div>
+
 <div id="outline-container-goto" class="outline-4">
 <h4 id="goto"><span class="section-number-4">4.2.5.</span> Goto</h4>
 <div class="outline-text-4" id="text-goto">
@@ -1412,6 +1446,7 @@ Evaluate Clojure code in the source code buffer
 </table>
 </div>
 </div>
+
 <div id="outline-container-send-code-to-repl" class="outline-4">
 <h4 id="send-code-to-repl"><span class="section-number-4">4.2.6.</span> Send code to REPL</h4>
 <div class="outline-text-4" id="text-send-code-to-repl">
@@ -1578,6 +1613,7 @@ Use the Evaluation key bindings when evaluating in source code buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-tests" class="outline-4">
 <h4 id="tests"><span class="section-number-4">4.2.7.</span> Tests</h4>
 <div class="outline-text-4" id="text-tests">
@@ -1614,6 +1650,7 @@ Use the Evaluation key bindings when evaluating in source code buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-toggles" class="outline-4">
 <h4 id="toggles"><span class="section-number-4">4.2.8.</span> Toggles</h4>
 <div class="outline-text-4" id="text-toggles">
@@ -1660,6 +1697,7 @@ Use the Evaluation key bindings when evaluating in source code buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-debugging" class="outline-4">
 <h4 id="debugging"><span class="section-number-4">4.2.9.</span> Debugging</h4>
 <div class="outline-text-4" id="text-debugging">
@@ -1835,6 +1873,7 @@ TODO: separate clojure-mode and sayid key bindings
 </table>
 </div>
 </div>
+
 <div id="outline-container-refactoring" class="outline-4">
 <h4 id="refactoring"><span class="section-number-4">4.2.10.</span> Refactoring</h4>
 <div class="outline-text-4" id="text-refactoring">
@@ -2126,6 +2165,7 @@ The following refactorings require cljr-refactor to be enabled and generally dep
 </table>
 </div>
 </div>
+
 <div id="outline-container-reformatting" class="outline-4">
 <h4 id="reformatting"><span class="section-number-4">4.2.11.</span> Reformatting</h4>
 <div class="outline-text-4" id="text-reformatting">
@@ -2182,6 +2222,7 @@ The following refactorings require cljr-refactor to be enabled and generally dep
 </table>
 </div>
 </div>
+
 <div id="outline-container-profiling" class="outline-4">
 <h4 id="profiling"><span class="section-number-4">4.2.12.</span> Profiling</h4>
 <div class="outline-text-4" id="text-profiling">
@@ -2239,6 +2280,7 @@ The following refactorings require cljr-refactor to be enabled and generally dep
 </div>
 </div>
 </div>
+
 <div id="outline-container-cider-buffers" class="outline-3">
 <h3 id="cider-buffers"><span class="section-number-3">4.3.</span> CIDER Buffers</h3>
 <div class="outline-text-3" id="text-cider-buffers">
@@ -2246,6 +2288,7 @@ The following refactorings require cljr-refactor to be enabled and generally dep
 In general, <code>q</code> should always quit the popped up buffer.
 </p>
 </div>
+
 <div id="outline-container-cider-repl-mode" class="outline-4">
 <h4 id="cider-repl-mode"><span class="section-number-4">4.3.1.</span> cider-repl-mode</h4>
 <div class="outline-text-4" id="text-cider-repl-mode">
@@ -2277,6 +2320,7 @@ In general, <code>q</code> should always quit the popped up buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-stacktrace-mode" class="outline-4">
 <h4 id="stacktrace-mode"><span class="section-number-4">4.3.2.</span> stacktrace-mode</h4>
 <div class="outline-text-4" id="text-stacktrace-mode">
@@ -2373,6 +2417,7 @@ In general, <code>q</code> should always quit the popped up buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-inspector-mode" class="outline-4">
 <h4 id="inspector-mode"><span class="section-number-4">4.3.3.</span> inspector-mode</h4>
 <div class="outline-text-4" id="text-inspector-mode">
@@ -2434,6 +2479,7 @@ In general, <code>q</code> should always quit the popped up buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-test-report-mode" class="outline-4">
 <h4 id="test-report-mode"><span class="section-number-4">4.3.4.</span> test-report-mode</h4>
 <div class="outline-text-4" id="text-test-report-mode">
@@ -2496,10 +2542,12 @@ In general, <code>q</code> should always quit the popped up buffer.
 </div>
 </div>
 </div>
+
 <div id="outline-container-sayid-buffers" class="outline-3">
 <h3 id="sayid-buffers"><span class="section-number-3">4.4.</span> Sayid Buffers</h3>
 <div class="outline-text-3" id="text-sayid-buffers">
 </div>
+
 <div id="outline-container-sayid-mode" class="outline-4">
 <h4 id="sayid-mode"><span class="section-number-4">4.4.1.</span> sayid-mode</h4>
 <div class="outline-text-4" id="text-sayid-mode">
@@ -2606,6 +2654,7 @@ In general, <code>q</code> should always quit the popped up buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-sayid-traced-mode" class="outline-4">
 <h4 id="sayid-traced-mode"><span class="section-number-4">4.4.2.</span> sayid-traced-mode</h4>
 <div class="outline-text-4" id="text-sayid-traced-mode">
@@ -2677,6 +2726,7 @@ In general, <code>q</code> should always quit the popped up buffer.
 </table>
 </div>
 </div>
+
 <div id="outline-container-sayid-pprint" class="outline-4">
 <h4 id="sayid-pprint"><span class="section-number-4">4.4.3.</span> sayid-pprint</h4>
 <div class="outline-text-4" id="text-sayid-pprint">
@@ -2725,10 +2775,12 @@ In general, <code>q</code> should always quit the popped up buffer.
 </div>
 </div>
 </div>
+
 <div id="outline-container-development-notes" class="outline-2">
 <h2 id="development-notes"><span class="section-number-2">5.</span> Development Notes</h2>
 <div class="outline-text-2" id="text-development-notes">
 </div>
+
 <div id="outline-container-indentation" class="outline-3">
 <h3 id="indentation"><span class="section-number-3">5.1.</span> Indentation</h3>
 <div class="outline-text-3" id="text-indentation">
@@ -2744,7 +2796,7 @@ specific vars.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

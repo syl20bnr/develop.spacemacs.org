@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:36 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ranger layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -241,6 +240,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -267,13 +267,14 @@ shows how you can set both variables at once via the
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '(ranger :variables
                        ranger-override-dired 'ranger
                        ranger-show-preview t))
-</code></pre>
+</pre>
 </div>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -283,6 +284,7 @@ shows how you can set both variables at once via the
 </div>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">2.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
@@ -291,6 +293,7 @@ Most parameters can be toggled on and off and stay within the current emacs
 session. Any settings that are desired on startup should be set below.
 </p>
 </div>
+
 <div id="outline-container-customizing" class="outline-3">
 <h3 id="customizing"><span class="section-number-3">2.1.</span> Customizing</h3>
 <div class="outline-text-3" id="text-customizing">
@@ -305,8 +308,8 @@ The possible values are:
 </ul>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-enter-with-minus 'deer)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-enter-with-minus 'deer)
+</pre>
 </div>
 
 <p>
@@ -315,8 +318,8 @@ while browsing the directories.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-cleanup-on-disable t)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-cleanup-on-disable t)
+</pre>
 </div>
 
 <p>
@@ -325,8 +328,8 @@ dired buffer.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-cleanup-eagerly t)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-cleanup-eagerly t)
+</pre>
 </div>
 
 <p>
@@ -334,8 +337,8 @@ You can choose to show dotfiles at ranger startup, toggled by <code>zh</code>
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-show-hidden t)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-show-hidden t)
+</pre>
 </div>
 
 <p>
@@ -344,8 +347,8 @@ return a string that is placed in the header-line.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-header-func 'ranger-header-line)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-header-func 'ranger-header-line)
+</pre>
 </div>
 
 <p>
@@ -354,11 +357,12 @@ return a string that is placed in the header-line.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-parent-header-func 'ranger-parent-header-line)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-parent-header-func 'ranger-parent-header-line)
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-dirvish-options" class="outline-3">
 <h3 id="dirvish-options"><span class="section-number-3">2.2.</span> Dirvish options</h3>
 <div class="outline-text-3" id="text-dirvish-options">
@@ -367,11 +371,11 @@ Enable <code>dired-omit-mode</code> in dirvish buffers by default (layer variabl
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '(ranger :variables
                        ranger-override-dired 'dirvish
                        dirvish-enable-dired-omit t))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -379,9 +383,9 @@ You can customize <code>dirvish-attributes</code> in your <code>dotspacemacs/use
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq dirvish-attributes
+<pre class="src src-elisp">(setq dirvish-attributes
       '(file-size file-time all-the-icons subtree-state vc-state))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -393,13 +397,14 @@ A recommended mode-line format for dirvish (add to <code>dotspacemacs/user-confi
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq dirvish-mode-line-format
+<pre class="src src-elisp">(setq dirvish-mode-line-format
       '(:left (sort file-time " " file-size " " file-modes " " file-link-number)
               :right (omit yank index)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-parent-options" class="outline-3">
 <h3 id="parent-options"><span class="section-number-3">2.3.</span> Parent options</h3>
 <div class="outline-text-3" id="text-parent-options">
@@ -408,8 +413,8 @@ You can set the number of folders to nest to the left, adjusted by <code>z-</cod
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-parent-depth 2)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-parent-depth 2)
+</pre>
 </div>
 
 <p>
@@ -417,8 +422,8 @@ You can set the size of the parent windows as a fraction of the frame size
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-width-parents 0.12)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-width-parents 0.12)
+</pre>
 </div>
 
 <p>
@@ -427,11 +432,12 @@ frame size to prevent filling up entire frame with parents.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-max-parent-width 0.12)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-max-parent-width 0.12)
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-preview-options" class="outline-3">
 <h3 id="preview-options"><span class="section-number-3">2.4.</span> Preview options</h3>
 <div class="outline-text-3" id="text-preview-options">
@@ -440,8 +446,8 @@ You can choose to show previews literally, or through find-file, toggled by <cod
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-show-literal t)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-show-literal t)
+</pre>
 </div>
 
 <p>
@@ -449,8 +455,8 @@ You can set the size of the preview windows as a fraction of the frame size
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-width-preview 0.55)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-width-preview 0.55)
+</pre>
 </div>
 
 <p>
@@ -460,8 +466,8 @@ your liking:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-excluded-extensions '("mkv" "iso" "mp4" "bin" "exe" "msi"))
-</code></pre>
+<pre class="src src-elisp">(setq ranger-excluded-extensions '("mkv" "iso" "mp4" "bin" "exe" "msi"))
+</pre>
 </div>
 
 <p>
@@ -469,12 +475,13 @@ To set the max files size (in MB), set the following parameter:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-elisp"><code>(setq ranger-max-preview-size 10)
-</code></pre>
+<pre class="src src-elisp">(setq ranger-max-preview-size 10)
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">3.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -711,7 +718,7 @@ Dirvish key bindings (when <code>ranger-override-dired</code> is <code>dirvish</
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:36</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

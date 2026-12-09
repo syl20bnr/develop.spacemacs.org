@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:36 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Transmission layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -249,10 +248,11 @@
 </div>
 </div>
 
-<div id="org134b698" class="figure">
+<div id="org85b772b" class="figure">
 <p><img src="img/transmission.png" alt="transmission.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -260,6 +260,7 @@
 This layer integrates a BitTorrent client into Spacemacs.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -269,6 +270,7 @@ This layer integrates a BitTorrent client into Spacemacs.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -278,9 +280,9 @@ install and configure <code>transmission-daemon</code>. Debian example:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>sudo apt-get -y install transmission-daemon
+<pre class="src src-sh">sudo apt-get -y install transmission-daemon
 sudo service transmission-daemon stop
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -292,15 +294,17 @@ Start the daemon:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-sh"><code>sudo service transmission-daemon start
-</code></pre>
+<pre class="src src-sh">sudo service transmission-daemon start
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-faq" class="outline-2">
 <h2 id="faq"><span class="section-number-2">3.</span> FAQ</h2>
 <div class="outline-text-2" id="text-faq">
 </div>
+
 <div id="outline-container-how-to-enable-status-auto-refresh" class="outline-3">
 <h3 id="how-to-enable-status-auto-refresh"><span class="section-number-3">3.1.</span> How to enable status auto refresh?</h3>
 <div class="outline-text-3" id="text-how-to-enable-status-auto-refresh">
@@ -310,19 +314,21 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq transmission-refresh-modes '(transmission-mode
+<pre class="src src-emacs-lisp">(setq transmission-refresh-modes '(transmission-mode
                                    transmission-files-mode
                                    transmission-info-mode
                                    transmission-peers-mode))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
 </div>
+
 <div id="outline-container-global" class="outline-3">
 <h3 id="global"><span class="section-number-3">4.1.</span> Global</h3>
 <div class="outline-text-3" id="text-global">
@@ -349,6 +355,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </table>
 </div>
 </div>
+
 <div id="outline-container-transmission-mode" class="outline-3">
 <h3 id="transmission-mode"><span class="section-number-3">4.2.</span> <code>transmission-mode</code></h3>
 <div class="outline-text-3" id="text-transmission-mode">
@@ -415,7 +422,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Add</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -432,7 +439,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Go to mode</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -454,7 +461,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Set property</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -486,7 +493,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Toggle</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -503,6 +510,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </table>
 </div>
 </div>
+
 <div id="outline-container-transmission-info-mode" class="outline-3">
 <h3 id="transmission-info-mode"><span class="section-number-3">4.3.</span> <code>transmission-info-mode</code></h3>
 <div class="outline-text-3" id="text-transmission-info-mode">
@@ -544,7 +552,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Go to mode</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -561,7 +569,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Set property</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -593,6 +601,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </table>
 </div>
 </div>
+
 <div id="outline-container-transmission-files-mode" class="outline-3">
 <h3 id="transmission-files-mode"><span class="section-number-3">4.4.</span> <code>transmission-files-mode</code></h3>
 <div class="outline-text-3" id="text-transmission-files-mode">
@@ -624,7 +633,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Go to mode</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -646,7 +655,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Set property</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -658,7 +667,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Toggle</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -675,6 +684,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </table>
 </div>
 </div>
+
 <div id="outline-container-transmission-peers-mode" class="outline-3">
 <h3 id="transmission-peers-mode"><span class="section-number-3">4.5.</span> <code>transmission-peers-mode</code></h3>
 <div class="outline-text-3" id="text-transmission-peers-mode">
@@ -695,7 +705,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Go to mode</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -707,6 +717,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </table>
 </div>
 </div>
+
 <div id="outline-container-transmission-turtle-mode" class="outline-3">
 <h3 id="transmission-turtle-mode"><span class="section-number-3">4.6.</span> <code>transmission-turtle-mode</code></h3>
 <div class="outline-text-3" id="text-transmission-turtle-mode">
@@ -727,7 +738,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 <tbody>
 <tr>
 <td class="org-left">Set property</td>
-<td class="org-left">&nbsp;</td>
+<td class="org-left">&#xa0;</td>
 </tr>
 </tbody>
 <tbody>
@@ -753,7 +764,7 @@ Add <code>(transmission :variables transmission-auto-refresh-all t)</code> to
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:36</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

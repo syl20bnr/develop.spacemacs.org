@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:36 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Theming layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -242,6 +241,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -249,6 +249,7 @@
 This layer allows for a simple way of modifying themes.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -260,6 +261,7 @@ This layer allows for a simple way of modifying themes.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -270,6 +272,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-usage" class="outline-2">
 <h2 id="usage"><span class="section-number-2">3.</span> Usage</h2>
 <div class="outline-text-2" id="text-usage">
@@ -280,21 +283,22 @@ It should be a list of the following form:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>((theme1 (face1 attributes...)
+<pre class="src src-emacs-lisp">((theme1 (face1 attributes...)
          (face2 attributes...)
          ...)
  (theme2 (face1 attributes...)
          (face2 attributes...)
          ...)
  ...)
-</code></pre>
+</pre>
 </div>
 </div>
+
 <div id="outline-container-example" class="outline-3">
 <h3 id="example"><span class="section-number-3">3.1.</span> Example</h3>
 <div class="outline-text-3" id="text-example">
 <div class="org-src-container">
-<pre class="src src-lisp"><code>(defun dotspacemacs/user-init ()
+<pre class="src src-lisp">(defun dotspacemacs/user-init ()
   (setq theming-modifications
         '((monokai
            ;; Font locking
@@ -306,7 +310,7 @@ It should be a list of the following form:
                                     :line-width 1
                                     :style released-button)
                               :background "#5a5a5a")))))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -321,6 +325,7 @@ spacemacs/update-theme</code>.
 </div>
 </div>
 </div>
+
 <div id="outline-container-attributes" class="outline-2">
 <h2 id="attributes"><span class="section-number-2">4.</span> Attributes</h2>
 <div class="outline-text-2" id="text-attributes">
@@ -339,6 +344,7 @@ common attributes you might want to tweak are the following:
 </dl>
 </div>
 </div>
+
 <div id="outline-container-faces" class="outline-2">
 <h2 id="faces"><span class="section-number-2">5.</span> Faces</h2>
 <div class="outline-text-2" id="text-faces">
@@ -379,6 +385,7 @@ As well as the mode-line faces for the active and inactive windows:
 </ul>
 </div>
 </div>
+
 <div id="outline-container-headers" class="outline-2">
 <h2 id="headers"><span class="section-number-2">6.</span> Headers</h2>
 <div class="outline-text-2" id="text-headers">
@@ -394,6 +401,7 @@ the symbol <code>all</code> to apply it on all themes.
 </dl>
 </div>
 </div>
+
 <div id="outline-container-example-1" class="outline-2">
 <h2 id="example-1"><span class="section-number-2">7.</span> Example</h2>
 <div class="outline-text-2" id="text-example-1">
@@ -402,7 +410,7 @@ An example of how to set the default font colour to be black in a custom theme l
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(defun dotspacemacs/user-init ()
+<pre class="src src-emacs-lisp">(defun dotspacemacs/user-init ()
 
   ; custom theme modification - overriding default font colour
   (setq-default
@@ -413,14 +421,14 @@ An example of how to set the default font colour to be black in a custom theme l
   )
 
 )
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:36</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

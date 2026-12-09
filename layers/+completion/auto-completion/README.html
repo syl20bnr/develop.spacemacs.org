@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Auto-completion layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -256,6 +255,7 @@
 </ul>
 </div>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -263,6 +263,7 @@
 This layer adds auto-completion to all supported language layers.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -276,6 +277,7 @@ This layer adds auto-completion to all supported language layers.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -291,10 +293,12 @@ layer for it to have any effect.
 </p>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">3.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
 </div>
+
 <div id="outline-container-key-bindings" class="outline-3">
 <h3 id="key-bindings"><span class="section-number-3">3.1.</span> Key bindings</h3>
 <div class="outline-text-3" id="text-key-bindings">
@@ -337,7 +341,7 @@ The default configuration of the layer is:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers '(
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers '(
   (auto-completion :variables
                    auto-completion-return-key-behavior 'complete
                    auto-completion-tab-key-behavior 'cycle
@@ -350,7 +354,7 @@ The default configuration of the layer is:
                    auto-completion-enable-help-tooltip nil
                    auto-completion-use-company-box nil
                    auto-completion-enable-sort-by-usage nil)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -359,6 +363,7 @@ you don't use it already.
 </p>
 </div>
 </div>
+
 <div id="outline-container-snippets-directories" class="outline-3">
 <h3 id="snippets-directories"><span class="section-number-3">3.2.</span> Snippets directories</h3>
 <div class="outline-text-3" id="text-snippets-directories">
@@ -382,6 +387,7 @@ If its value is <code>nil</code> then the path <code>~/.emacs.d/private/snippets
 </p>
 </div>
 </div>
+
 <div id="outline-container-show-snippets-in-auto-completion-popup" class="outline-3">
 <h3 id="show-snippets-in-auto-completion-popup"><span class="section-number-3">3.3.</span> Show snippets in auto-completion popup</h3>
 <div class="outline-text-3" id="text-show-snippets-in-auto-completion-popup">
@@ -391,13 +397,14 @@ the popup, set the variable <code>auto-completion-enable-snippets-in-popup</code
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((auto-completion :variables
                                  auto-completion-enable-snippets-in-popup t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-tooltips" class="outline-3">
 <h3 id="tooltips"><span class="section-number-3">3.4.</span> Tooltips</h3>
 <div class="outline-text-3" id="text-tooltips">
@@ -407,10 +414,10 @@ to <code>t</code>.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((auto-completion :variables
                     auto-completion-enable-help-tooltip t)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -419,10 +426,10 @@ To enable manual non-automatic invocation of docstring tooltips, set it to
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((auto-completion :variables
                     auto-completion-enable-help-tooltip 'manual)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -432,6 +439,7 @@ However the tooltip may overlap on text on macOS, you can use <code>company-box<
 </p>
 </div>
 </div>
+
 <div id="outline-container-sort-results-by-usage" class="outline-3">
 <h3 id="sort-results-by-usage"><span class="section-number-3">3.5.</span> Sort results by usage</h3>
 <div class="outline-text-3" id="text-sort-results-by-usage">
@@ -449,13 +457,14 @@ performance.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
   '((auto-completion :variables
                     auto-completion-enable-sort-by-usage t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-disable-auto-completion-in-specific-layers" class="outline-3">
 <h3 id="disable-auto-completion-in-specific-layers"><span class="section-number-3">3.6.</span> Disable auto-completion in specific layers</h3>
 <div class="outline-text-3" id="text-disable-auto-completion-in-specific-layers">
@@ -464,6 +473,7 @@ See general documentation on how to <a href="../../../doc/DOCUMENTATION.html#dis
 </p>
 </div>
 </div>
+
 <div id="outline-container-enable-company-globally" class="outline-3">
 <h3 id="enable-company-globally"><span class="section-number-3">3.7.</span> Enable company globally</h3>
 <div class="outline-text-3" id="text-enable-company-globally">
@@ -480,6 +490,7 @@ provided by the layer system like <a href="../../../doc/DOCUMENTATION.html#disab
 </p>
 </div>
 </div>
+
 <div id="outline-container-replacing-company-by-auto-complete" class="outline-3">
 <h3 id="replacing-company-by-auto-complete"><span class="section-number-3">3.8.</span> Replacing company by auto-complete</h3>
 <div class="outline-text-3" id="text-replacing-company-by-auto-complete">
@@ -489,6 +500,7 @@ variable, then you are free to enable <code>auto-complete</code> globally.
 </p>
 </div>
 </div>
+
 <div id="outline-container-add-auto-completion-in-a-layer" class="outline-3">
 <h3 id="add-auto-completion-in-a-layer"><span class="section-number-3">3.9.</span> Add auto-completion in a layer</h3>
 <div class="outline-text-3" id="text-add-auto-completion-in-a-layer">
@@ -502,7 +514,7 @@ In the file <code>packages.el</code> of the python layer:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Add the relevant packages to the layer
+<pre class="src src-emacs-lisp">;; Add the relevant packages to the layer
 ;; here it is `company-anaconda'
 (setq python-packages
   '(...
@@ -516,10 +528,11 @@ In the file <code>packages.el</code> of the python layer:
     (spacemacs|add-company-backends
        :backends company-anaconda
        :modes python-mode)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-completion-back-ends" class="outline-3">
 <h3 id="completion-back-ends"><span class="section-number-3">3.10.</span> Completion back ends</h3>
 <div class="outline-text-3" id="text-completion-back-ends">
@@ -532,14 +545,15 @@ your <code>.spacemacs</code> file with (e.g.)
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default
+<pre class="src src-emacs-lisp">(setq-default
  dotspacemacs-configuration-layers
  '((auto-completion :variables
                     spacemacs-default-company-backends '(company-files company-capf))))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-improved-faces" class="outline-3">
 <h3 id="improved-faces"><span class="section-number-3">3.11.</span> Improved faces</h3>
 <div class="outline-text-3" id="text-improved-faces">
@@ -548,20 +562,22 @@ For nicer-looking faces, try adding the following to `custom-set-faces` in your 
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(custom-set-faces
+<pre class="src src-emacs-lisp">(custom-set-faces
  '(company-tooltip-common
    ((t (:inherit company-tooltip :weight bold :underline nil))))
  '(company-tooltip-common-selection
    ((t (:inherit company-tooltip-selection :weight bold :underline nil)))))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings-1" class="outline-2">
 <h2 id="key-bindings-1"><span class="section-number-2">4.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings-1">
 </div>
+
 <div id="outline-container-company" class="outline-3">
 <h3 id="company"><span class="section-number-3">4.1.</span> Company</h3>
 <div class="outline-text-3" id="text-company">
@@ -675,6 +691,7 @@ Emacs style:
 </table>
 </div>
 </div>
+
 <div id="outline-container-auto-complete" class="outline-3">
 <h3 id="auto-complete"><span class="section-number-3">4.2.</span> Auto-complete</h3>
 <div class="outline-text-3" id="text-auto-complete">
@@ -726,6 +743,7 @@ Emacs style:
 </table>
 </div>
 </div>
+
 <div id="outline-container-yasnippet" class="outline-3">
 <h3 id="yasnippet"><span class="section-number-3">4.3.</span> Yasnippet</h3>
 <div class="outline-text-3" id="text-yasnippet">
@@ -757,6 +775,7 @@ Emacs style:
 </table>
 </div>
 </div>
+
 <div id="outline-container-auto-yasnippet" class="outline-3">
 <h3 id="auto-yasnippet"><span class="section-number-3">4.4.</span> Auto-yasnippet</h3>
 <div class="outline-text-3" id="text-auto-yasnippet">
@@ -802,7 +821,7 @@ Emacs style:
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

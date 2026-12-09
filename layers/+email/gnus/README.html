@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Gnus layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -240,10 +239,11 @@
 </div>
 </div>
 
-<div id="orgbdef18d" class="figure">
+<div id="orgf0419b3" class="figure">
 <p><img src="img/gnus.gif" alt="gnus.gif" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -251,6 +251,7 @@
 This layer integrates a general purpose email/newsgroup client into Spacemacs.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -262,6 +263,7 @@ This layer integrates a general purpose email/newsgroup client into Spacemacs.
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -272,6 +274,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-basic-concepts" class="outline-2">
 <h2 id="basic-concepts"><span class="section-number-2">3.</span> Basic Concepts</h2>
 <div class="outline-text-2" id="text-basic-concepts">
@@ -286,6 +289,7 @@ the Group Buffer if Topic Mode is enabled(default).</dd>
 </dl>
 </div>
 </div>
+
 <div id="outline-container-adding-news-sources" class="outline-2">
 <h2 id="adding-news-sources"><span class="section-number-2">4.</span> Adding news sources</h2>
 <div class="outline-text-2" id="text-adding-news-sources">
@@ -295,7 +299,7 @@ following:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Get email, and store in nnml
+<pre class="src src-emacs-lisp">;; Get email, and store in nnml
 (setq gnus-secondary-select-methods
   '(
     (nntp "gmane"
@@ -304,7 +308,7 @@ following:
     (nntp "nntp.aioe.org")
     (nntp "news.gwene.org")
     ))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -312,6 +316,7 @@ For adding RSS Feeds please see the <a href="#key-bindings">key bindings section
 </p>
 </div>
 </div>
+
 <div id="outline-container-configuring-gmail" class="outline-2">
 <h2 id="configuring-gmail"><span class="section-number-2">5.</span> Configuring gmail</h2>
 <div class="outline-text-2" id="text-configuring-gmail">
@@ -321,7 +326,7 @@ To configure Gnus with gmail support you can add the following to your
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>;; Get email, and store in nnml
+<pre class="src src-emacs-lisp">;; Get email, and store in nnml
 (setq gnus-secondary-select-methods
 '(
   (nnimap "gmail"
@@ -349,7 +354,7 @@ To configure Gnus with gmail support you can add the following to your
 ;; Store email in ~/gmail directory
 (setq nnml-directory "~/gmail")
 (setq message-directory "~/gmail")
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -357,7 +362,7 @@ Authentication for your gmail account is best stored in an <code>authinfo</code>
 <code>authinfo.pgp</code> file. It must be of the form:
 </p>
 
-<pre class="example" id="orge55c63c">
+<pre class="example" id="orgf351767">
 machine smtp.gmail.com login name@gmail.com password SUPER_SECRET_PASS
 machine imap.gmail.com login name@gmail.com port 993 password SUPER_SECRET_PASS
 </pre>
@@ -368,6 +373,7 @@ password</a>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-org-mime-in-org-layer" class="outline-2">
 <h2 id="org-mime-in-org-layer"><span class="section-number-2">6.</span> Org MIME in Org layer</h2>
 <div class="outline-text-2" id="text-org-mime-in-org-layer">
@@ -382,6 +388,7 @@ from org mode to html. An org mode buffer can be sent via html email by pressing
 </p>
 </div>
 </div>
+
 <div id="outline-container-setup-variables" class="outline-2">
 <h2 id="setup-variables"><span class="section-number-2">7.</span> Setup variables</h2>
 <div class="outline-text-2" id="text-setup-variables">
@@ -390,7 +397,7 @@ The Gnus layer defines the following variables like this:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>gnus-summary-line-format "%U%R%z %(%&amp;user-date;  %-15,15f  %B (%c) %s%)\n"
+<pre class="src src-emacs-lisp">gnus-summary-line-format "%U%R%z %(%&amp;user-date;  %-15,15f  %B (%c) %s%)\n"
 gnus-user-date-format-alist '((t . "%Y-%m-%d %H:%M"))
 gnus-group-line-format "%M%S%p%P%5y:%B %G\n";;"%B%(%g%)"
 gnus-summary-thread-gathering-function 'gnus-gather-threads-by-references
@@ -410,7 +417,7 @@ gnus-mime-display-multipart-related-as-mixed t ; Show more MIME-stuff:
 gnus-auto-select-first nil ; Don't get the first article automatically:
 smiley-style 'medium
 gnus-keep-backlog '0
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -419,6 +426,7 @@ section of <code>.spacemacs</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">8.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -507,7 +515,7 @@ Basic and Spacemacs specific key bindings can be found in the following table.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

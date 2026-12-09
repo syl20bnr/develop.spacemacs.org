@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Japanese layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -249,10 +248,11 @@
 </div>
 </div>
 
-<div id="orgdb04c95" class="figure">
+<div id="orgda69e01" class="figure">
 <p><img src="img/Japanese.png" alt="Japanese.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -260,6 +260,7 @@
 This Layer adds Japanese related packages.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -278,10 +279,12 @@ when exporting org-mode to html.</li>
 </div>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">2.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
 </div>
+
 <div id="outline-container-layer" class="outline-3">
 <h3 id="layer"><span class="section-number-3">2.1.</span> Layer</h3>
 <div class="outline-text-3" id="text-layer">
@@ -292,6 +295,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-3">
 <h3 id="configuration"><span class="section-number-3">2.2.</span> Configuration</h3>
 <div class="outline-text-3" id="text-configuration">
@@ -299,6 +303,7 @@ file.
 For a basic configuration, add this to your <code>~/.spacemacs</code> inside <code>dotspacemacs/user-config</code>:
 </p>
 </div>
+
 <div id="outline-container-evil-tutor-ja" class="outline-4">
 <h4 id="evil-tutor-ja"><span class="section-number-4">2.2.1.</span> evil-tutor-ja</h4>
 <div class="outline-text-4" id="text-evil-tutor-ja">
@@ -307,6 +312,7 @@ By default, the variable <code>evil-tutor-working-ja-directory</code> is assigne
 </p>
 </div>
 </div>
+
 <div id="outline-container-migemo" class="outline-4">
 <h4 id="migemo"><span class="section-number-4">2.2.2.</span> migemo</h4>
 <div class="outline-text-4" id="text-migemo">
@@ -318,9 +324,9 @@ For example, if you install <a href="https://www.kaoriya.net/software/cmigemo/">
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(with-eval-after-load "migemo"
+<pre class="src src-emacs-lisp">(with-eval-after-load "migemo"
   (setq migemo-dictionary "c:/app/cmigemo-default-win64/dict/utf-8/migemo-dict"))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -328,9 +334,9 @@ inside <code>dotspacemacs/user-config</code>, or
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(japanese :variables
+<pre class="src src-emacs-lisp">(japanese :variables
           migemo-dictionary "c:/app/cmigemo-default-win64/dict/utf-8/migemo-dict")
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -338,6 +344,7 @@ inside <code>dotspacemacs-configuration-layers</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-helm-with-migemo" class="outline-4">
 <h4 id="helm-with-migemo"><span class="section-number-4">2.2.3.</span> helm-with-migemo</h4>
 <div class="outline-text-4" id="text-helm-with-migemo">
@@ -346,9 +353,9 @@ If you want to use helm with migemo, you should add:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(with-eval-after-load "migemo"
+<pre class="src src-emacs-lisp">(with-eval-after-load "migemo"
   (helm-migemo-mode 1))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -356,9 +363,9 @@ inside <code>dotspacemacs/user-config</code>, or
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(japanese :variables
+<pre class="src src-emacs-lisp">(japanese :variables
            helm-migemo-mode 1)
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -368,6 +375,7 @@ by helm.
 </p>
 </div>
 </div>
+
 <div id="outline-container-avy-migemo" class="outline-4">
 <h4 id="avy-migemo"><span class="section-number-4">2.2.4.</span> avy-migemo</h4>
 <div class="outline-text-4" id="text-avy-migemo">
@@ -381,11 +389,11 @@ By default, you can use <code>avy-migemo</code> for <code>helm-mode</code>. For 
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(with-eval-after-load "migemo"
+<pre class="src src-emacs-lisp">(with-eval-after-load "migemo"
   (require 'avy-migemo-e.g.ivy)
   (require 'avy-migemo-e.g.swiper)
   (require 'avy-migemo-e.g.counsel))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -393,6 +401,7 @@ inside <code>dotspacemacs/user-config</code>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-ddskk" class="outline-4">
 <h4 id="ddskk"><span class="section-number-4">2.2.5.</span> ddskk</h4>
 <div class="outline-text-4" id="text-ddskk">
@@ -402,6 +411,7 @@ some <a href="http://openlab.ring.gr.jp/skk/ddskk.html">documents</a>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-pangu-spacing" class="outline-4">
 <h4 id="pangu-spacing"><span class="section-number-4">2.2.6.</span> pangu-spacing</h4>
 <div class="outline-text-4" id="text-pangu-spacing">
@@ -411,8 +421,8 @@ mode globally, add:
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(global-pangu-spacing-mode 1)
-</code></pre>
+<pre class="src src-emacs-lisp">(global-pangu-spacing-mode 1)
+</pre>
 </div>
 
 <p>
@@ -422,6 +432,7 @@ inside <code>dotspacemacs/user-config</code>.
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">3.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -433,7 +444,7 @@ By default, <code>C-x j</code> toggles <code>skk-mode</code>.
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>

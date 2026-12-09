@@ -3,13 +3,13 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-12-02 Wed 18:35 -->
+<!-- 2026-12-09 Wed 22:02 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>LaTeX layer</title>
 <meta name="author" content="root" />
 <meta name="generator" content="Org Mode" />
-<style type="text/css">
+<style>
   #content { max-width: 60em; margin: auto; }
   .title  { text-align: center;
              margin-bottom: .2em; }
@@ -57,7 +57,6 @@
   pre.src-asymptote:before { content: 'Asymptote'; }
   pre.src-awk:before { content: 'Awk'; }
   pre.src-authinfo::before { content: 'Authinfo'; }
-  pre.src-c:before { content: 'C'; }
   pre.src-C:before { content: 'C'; }
   /* pre.src-C++ doesn't work in CSS */
   pre.src-clojure:before { content: 'Clojure'; }
@@ -72,7 +71,7 @@
   pre.src-haskell:before { content: 'Haskell'; }
   pre.src-hledger:before { content: 'hledger'; }
   pre.src-java:before { content: 'Java'; }
-  pre.src-js:before { content: 'JavaScript'; }
+  pre.src-js:before { content: 'Javascript'; }
   pre.src-latex:before { content: 'LaTeX'; }
   pre.src-ledger:before { content: 'Ledger'; }
   pre.src-lisp:before { content: 'Lisp'; }
@@ -260,10 +259,11 @@
 </div>
 </div>
 
-<div id="orgf6a7a4d" class="figure">
+<div id="org8446347" class="figure">
 <p><img src="img/latex.png" alt="latex.png" />
 </p>
 </div>
+
 <div id="outline-container-description" class="outline-2">
 <h2 id="description"><span class="section-number-2">1.</span> Description</h2>
 <div class="outline-text-2" id="text-description">
@@ -271,6 +271,7 @@
 This layer adds support for LaTeX files with <a href="https://savannah.gnu.org/projects/auctex/">AucTeX</a>.
 </p>
 </div>
+
 <div id="outline-container-features" class="outline-3">
 <h3 id="features"><span class="section-number-3">1.1.</span> Features:</h3>
 <div class="outline-text-3" id="text-features">
@@ -285,6 +286,7 @@ This layer adds support for LaTeX files with <a href="https://savannah.gnu.org/p
 </div>
 </div>
 </div>
+
 <div id="outline-container-bibtex" class="outline-2">
 <h2 id="bibtex"><span class="section-number-2">2.</span> BibTeX</h2>
 <div class="outline-text-2" id="text-bibtex">
@@ -294,6 +296,7 @@ the <a href="../../%2Blang/bibtex/README.html">BibTeX layer</a>.
 </p>
 </div>
 </div>
+
 <div id="outline-container-install" class="outline-2">
 <h2 id="install"><span class="section-number-2">3.</span> Install</h2>
 <div class="outline-text-2" id="text-install">
@@ -304,6 +307,7 @@ file.
 </p>
 </div>
 </div>
+
 <div id="outline-container-configuration" class="outline-2">
 <h2 id="configuration"><span class="section-number-2">4.</span> Configuration</h2>
 <div class="outline-text-2" id="text-configuration">
@@ -314,6 +318,7 @@ layer is used, then the layer automatically configures <code>pdf-tools</code> as
 'output-pdf' viewer, see <a href="#pdf-viewer">4.3</a>.
 </p>
 </div>
+
 <div id="outline-container-variables" class="outline-3">
 <h3 id="variables"><span class="section-number-3">4.1.</span> Variables</h3>
 <div class="outline-text-3" id="text-variables">
@@ -404,6 +409,7 @@ Sensible defaults have been provided, however they may all be overridden in your
 </table>
 </div>
 </div>
+
 <div id="outline-container-choosing-a-backend" class="outline-3">
 <h3 id="choosing-a-backend"><span class="section-number-3">4.2.</span> Choosing a backend</h3>
 <div class="outline-text-3" id="text-choosing-a-backend">
@@ -411,6 +417,7 @@ Sensible defaults have been provided, however they may all be overridden in your
 This layer provides two alternative backends to choose from.
 </p>
 </div>
+
 <div id="outline-container-lsp" class="outline-4">
 <h4 id="lsp"><span class="section-number-4">4.2.1.</span> LSP</h4>
 <div class="outline-text-4" id="text-lsp">
@@ -426,8 +433,8 @@ Currently, the LaTeX LSP backend depends on <code>TexLab</code>. You may built t
 </p>
 
 <div class="org-src-container">
-<pre class="src src-shell"><code>cargo install --git https://github.com/latex-lsp/texlab
-</code></pre>
+<pre class="src src-shell">cargo install --git https://github.com/latex-lsp/texlab
+</pre>
 </div>
 
 <p>
@@ -441,9 +448,9 @@ To explicitly choose LSP backend for <code>LaTeX</code> layer, add the following
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-backend 'lsp)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -455,6 +462,7 @@ to switch to suggestions provided by RefTeX.
 </p>
 </div>
 </div>
+
 <div id="outline-container-company-auctex" class="outline-4">
 <h4 id="company-auctex"><span class="section-number-4">4.2.2.</span> Company-auctex</h4>
 <div class="outline-text-4" id="text-company-auctex">
@@ -474,9 +482,9 @@ To explicitly choose <code>company-auctex</code> as the backend, set the followi
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-backend 'company-auctex)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -489,13 +497,14 @@ use <code>company-auctex</code> for math symbols completion set the following in
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :packages (not company-math))))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
 </div>
+
 <div id="outline-container-pdf-viewer" class="outline-3">
 <h3 id="pdf-viewer"><span class="section-number-3">4.3.</span> PDF viewer</h3>
 <div class="outline-text-3" id="text-pdf-viewer">
@@ -512,6 +521,7 @@ the output pdf's, set the layer variable <code>latex-view-with-pdf-tools</code> 
 </p>
 </div>
 </div>
+
 <div id="outline-container-previewing" class="outline-3">
 <h3 id="previewing"><span class="section-number-3">4.4.</span> Previewing</h3>
 <div class="outline-text-3" id="text-previewing">
@@ -525,9 +535,9 @@ To update the preview buffer automatically after recompiling, set
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-refresh-preview t)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -536,6 +546,7 @@ To update the preview buffer automatically after recompiling, set
 </p>
 </div>
 </div>
+
 <div id="outline-container-build-command" class="outline-3">
 <h3 id="build-command"><span class="section-number-3">4.5.</span> Build command</h3>
 <div class="outline-text-3" id="text-build-command">
@@ -556,12 +567,13 @@ shown below.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-build-command "LaTeX")))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-tex-engine" class="outline-3">
 <h3 id="tex-engine"><span class="section-number-3">4.6.</span> TeX Engine</h3>
 <div class="outline-text-3" id="text-tex-engine">
@@ -593,10 +605,10 @@ variable. For example, you can append these code to the end of a <code>.tex</cod
 </p>
 
 <div class="org-src-container">
-<pre class="src src-tex"><code>%%% Local Variables:
+<pre class="src src-tex">%%% Local Variables:
 %%% TeX-engine: xetex
 %%% End:
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -612,9 +624,9 @@ variable.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-build-engine 'xetex)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -623,6 +635,7 @@ More information on TeX engine and languages support can be found in <code>aucte
 </p>
 </div>
 </div>
+
 <div id="outline-container-auto-fill" class="outline-3">
 <h3 id="auto-fill"><span class="section-number-3">4.7.</span> Auto-fill</h3>
 <div class="outline-text-3" id="text-auto-fill">
@@ -632,9 +645,9 @@ To disable auto-fill (which is on by default) set the variable
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-enable-auto-fill nil)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -654,6 +667,7 @@ The variable <code>latex-nofill-env</code> provides the list of environment name
 </ul>
 </div>
 </div>
+
 <div id="outline-container-folding" class="outline-3">
 <h3 id="folding"><span class="section-number-3">4.8.</span> Folding</h3>
 <div class="outline-text-3" id="text-folding">
@@ -663,12 +677,13 @@ is nil.
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-enable-folding t)))
-</code></pre>
+</pre>
 </div>
 </div>
 </div>
+
 <div id="outline-container-magic-latex-buffer" class="outline-3">
 <h3 id="magic-latex-buffer"><span class="section-number-3">4.9.</span> Magic latex buffer</h3>
 <div class="outline-text-3" id="text-magic-latex-buffer">
@@ -679,9 +694,9 @@ a negative impact on performance, see also <a href="https://github.com/zk-phi/ma
 </p>
 
 <div class="org-src-container">
-<pre class="src src-emacs-lisp"><code>(setq-default dotspacemacs-configuration-layers
+<pre class="src src-emacs-lisp">(setq-default dotspacemacs-configuration-layers
               '((latex :variables latex-enable-magic t)))
-</code></pre>
+</pre>
 </div>
 
 <p>
@@ -705,6 +720,7 @@ By default, the underlying latex code is echoed in the echo area.
 </div>
 </div>
 </div>
+
 <div id="outline-container-key-bindings" class="outline-2">
 <h2 id="key-bindings"><span class="section-number-2">5.</span> Key bindings</h2>
 <div class="outline-text-2" id="text-key-bindings">
@@ -980,6 +996,7 @@ By default, the underlying latex code is echoed in the echo area.
 </tbody>
 </table>
 </div>
+
 <div id="outline-container-folding-1" class="outline-3">
 <h3 id="folding-1"><span class="section-number-3">5.1.</span> Folding</h3>
 <div class="outline-text-3" id="text-folding-1">
@@ -1060,6 +1077,7 @@ Available only when <code>latex-enable-folding</code> is non nil.
 </table>
 </div>
 </div>
+
 <div id="outline-container-reftex" class="outline-3">
 <h3 id="reftex"><span class="section-number-3">5.2.</span> RefTeX</h3>
 <div class="outline-text-3" id="text-reftex">
@@ -1146,6 +1164,7 @@ Available only when <code>latex-enable-folding</code> is non nil.
 </table>
 </div>
 </div>
+
 <div id="outline-container-evil-tex" class="outline-3">
 <h3 id="evil-tex"><span class="section-number-3">5.3.</span> evil-tex</h3>
 <div class="outline-text-3" id="text-evil-tex">
@@ -1199,7 +1218,7 @@ toggle".
 </div>
 <div id="postamble" class="status">
 <p class="author">Author: root</p>
-<p class="date">Created: 2026-12-02 Wed 18:35</p>
+<p class="date">Created: 2026-12-09 Wed 22:02</p>
 <p class="validation"><a href="https://validator.w3.org/check?uri=referer">Validate</a></p>
 </div>
 </body>
